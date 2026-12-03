@@ -62,6 +62,10 @@ Maui.ContextualMenu
         text: i18nc("@action:inmenu", "Remove")
         icon.name: "edit-delete"
         Maui.Controls.status: Maui.Controls.Negative
-        onTriggered: removeFiles([model.get(index).url])
+        onTriggered:
+        {
+            const url = model.get(index).url
+            removeFiles(selectionBar && selectionBar.contains(url) ? Array.from(selectionBar.uris) : [url])
+        }
     }
 }
