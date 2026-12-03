@@ -147,6 +147,15 @@ Maui.SettingsDialog
     Maui.InfoDialog
     {
         id: confirmationDialog
+        implicitWidth: Maui.Style.units.gridUnit * 22
+        template.iconSizeHint: 32
+        template.iconVisible: true
+        Binding
+        {
+            target: confirmationDialog.footer.contentItem
+            property: "layoutDirection"
+            value: Qt.RightToLeft
+        }
         property string sourceUrl: ""
         property string sourceLabel: ""
 

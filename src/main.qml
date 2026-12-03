@@ -238,6 +238,8 @@ Maui.ApplicationWindow
     Settings
     {
         id: settings
+        property alias playerVolume: _playerView.playerVolume
+        property alias lastAudibleVolume: root.lastAudibleVolume
         property string colorScheme: "Breeze"
         property string sortBy: "modified"
         property int sortOrder: Qt.DescendingOrder
@@ -269,32 +271,10 @@ Maui.ApplicationWindow
     {
         id: removeDialogComponent
 
-        FB.FileListingDialog
+        FB.DeleteDialog
         {
-            title: i18n("Delete files?")
-            message: i18n("Are sure you want to delete %1 files", urls.length)
-            template.iconSource: "emblem-warning"
+            onConfirmed: (urls) => Clip.Clip.removeFiles(urls)
             onClosed: destroy()
-
-            actions: [
-                Action
-                {
-                    text: i18n("Delete")
-                    Maui.Controls.status: Maui.Controls.Negative
-                    onTriggered:
-                    {
-                        Clip.Clip.removeFiles(urls)
-
-                        close()
-                    }
-                },
-
-                Action
-                {
-                    text: i18n("Cancel")
-                    onTriggered: close()
-                }
-            ]
         }
     }
 
@@ -462,7 +442,10 @@ Maui.ApplicationWindow
         headBar.leftContent: [
             ToolButton
             {
-                icon.name: (_workspace.sideBar.visible && _workspace.sideBar.position > 0) ? "sidebar-collapse" : "sidebar-expand"
+                id: _sidebarToggleButton
+                property bool sidebarOpen: _workspace.sideBar.visible
+
+                icon.name: sidebarOpen ? "sidebar-collapse" : "sidebar-expand"
                 onClicked:
                 {
                     const opening = _workspace.sideBar.position === 0
@@ -471,7 +454,15 @@ Maui.ApplicationWindow
                     if (opening && currentRoute && currentRoute.forceActiveFocus)
                         Qt.callLater(() => currentRoute.forceActiveFocus())
                 }
-                checked: _workspace.sideBar.visible && _workspace.sideBar.position > 0
+                checked: sidebarOpen
+
+                Connections
+                {
+                    target: _workspace.sideBar
+                    function onOpened() { _sidebarToggleButton.sidebarOpen = true }
+                    function onClosed() { _sidebarToggleButton.sidebarOpen = false }
+                }
+
                 ToolTip.delay: 1000
                 ToolTip.timeout: 5000
                 ToolTip.visible: hovered
@@ -616,6 +607,7 @@ Maui.ApplicationWindow
             sideBar.collapsed: true
             sideBar.autoShow: false
             sideBar.autoHide: true
+            sideBar.animationDuration: _workspace.sideBar.position > 0 ? Maui.Style.units.longDuration : 0
             sideBar.floats: true
             sideBar.height: Math.max(0, _workspace.height - _playerPage.footBar.height - Maui.Style.space.small)
 
