@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: maui-cinema\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/maui-clip/issues\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
 "PO-Revision-Date: 2025-05-22 17:00+0200\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
@@ -15,409 +15,1107 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.04.1\n"
+"X-Generator: TolkTolk\n"
 
-#: src/controllers/YouTube.qml:95
-#, kde-format
-msgid "Custom API Key"
-msgstr "Chiave API personalizzata"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0885c2787216845fea833fe98bb592a697551fe53c60d2419201b19c7a3d641b",
+# "contextual:9bc444450c0dc1e09a0febc880737972f6c4081ca2e9d192438f692054ecda9f"]]
+#: src/views/ListDelegate.qml:29
+msgid "%1 %2"
+msgstr "%1 %2"
 
-#: src/controllers/YouTube.qml:114
-#, kde-format
-msgid "Search results"
-msgstr "Risultati della ricerca"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7b06f36de34490f692afbbe97cd4e7fd8700fc0b43a0e441da69b44379099987",
+# "contextual:bcb14420a081bec166198d47a131fc799f650e85abaf7f4279cb1db3bf4dd535"]]
+#: src/views/ListDelegate.qml:18
+msgid "%1 B"
+msgstr "%1 B"
 
-#: src/controllers/YouTube.qml:209
-#, kde-format
-msgid "No Results!"
-msgstr "Nessun risultato."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["525e539df3f246c3dba5c11f8c21d24f634d759332baf3f5d647c76da5f773e4",
+# "contextual:29a8b714a553d3ff74007958715f583cd96581c6aafd06a3fe1e9f83bff4873a"]]
+#: src/main.qml:1260
+msgid "+5s"
+msgstr "+5 secondi"
 
-#: src/controllers/YouTube.qml:210
-#, kde-format
-msgid "Try with another query"
-msgstr "Prova con un'altra interrogazione"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d0a865a68a60a3acc42b108c6988c4ff30da77bd576ea7e5c2d49523880080c4",
+# "contextual:9aeb457ba4f81bcd1018ad79f0f13899611674b867789566c40ec30d95bf0909"]]
+#: src/main.qml:1150
+msgid "-5s"
+msgstr "-5 secondi"
 
-#: src/controllers/YouTube.qml:249
-#, kde-format
-msgid "Search videos..."
-msgstr "Cerca video..."
-
-#: src/main.cpp:100
-#, kde-format
-msgid "Browse and play your videos."
-msgstr "Sfoglia e riproduce i video."
-
-#: src/main.cpp:105
-#, kde-format
-msgid "Developer"
-msgstr "Sviluppatore"
-
-#: src/main.qml:82
-#, kde-format
-msgid "Delete files?"
-msgstr "Eliminare i file?"
-
-#: src/main.qml:83
-#, kde-format
-msgid "Are sure you want to delete %1 files"
-msgstr "Sei sicuro di voler eliminare %1 file?"
-
-#: src/main.qml:91
-#, kde-format
-msgid "Delete"
-msgstr "Elimina"
-
-#: src/main.qml:104
-#, kde-format
-msgid "Cancel"
-msgstr "Annulla"
-
-#: src/main.qml:126 src/views/collection/CollectionView.qml:42
-#, kde-format
-msgid "Open URL"
-msgstr "Apri URL"
-
-#: src/main.qml:128
-#, kde-format
-msgid ""
-"Enter any remote location, like YouTube video URLs, or from other services "
-"supported by MPV."
-msgstr ""
-"Inserisci una posizione remota, ad esempio URL di video su YouTube o su "
-"altri servizi supportati da MPV."
-
-#: src/main.qml:216
-#, kde-format
-msgid "Now playing"
-msgstr "In riproduzione"
-
-#: src/main.qml:327 src/views/youtube/YouTubeView.qml:25
-#, kde-format
-msgid "Nothing Here!"
-msgstr "Non c'è niente qui."
-
-#: src/main.qml:328
-#, kde-format
-msgid "Open a new video from your collection or file system."
-msgstr "Apri un nuovo video dalla tua collezione o dal file system."
-
-#. i18n("Screenshots")}};
-#: src/main.qml:348 src/models/tagsmodel.cpp:14
-#: src/views/settings/SettingsDialog.qml:36
-#, kde-format
-msgid "Collection"
-msgstr "Collezione"
-
-#: src/main.qml:430
-#, kde-format
-msgid "Toggle SideBar"
-msgstr "Attiva o disattiva la barra laterale"
-
-#: src/models/tagsmodel.cpp:10
-#, kde-format
-msgid "Favorites"
-msgstr "Preferiti"
-
-#: src/models/tagsmodel.cpp:11
-#, kde-format
-msgid "Downloads"
-msgstr "Scaricamenti"
-
-#: src/models/tagsmodel.cpp:12
-#, kde-format
-msgid "Videos"
-msgstr "Video"
-
-#: src/models/tagsmodel.cpp:21 src/models/tagsmodel.cpp:59
-#: src/views/ItemMenu.qml:29
-#, kde-format
-msgid "Tags"
-msgstr "Etichette"
-
-#: src/views/BrowserLayout.qml:69
-#, kde-format
-msgid "Search %1 video"
-msgid_plural "Search %1 videos"
-msgstr[0] "Cerca un video"
-msgstr[1] "Cerca %1 video"
-
-#: src/views/collection/CollectionView.qml:53
-#, kde-format
-msgid "Settings"
-msgstr "Impostazioni"
-
-#: src/views/collection/CollectionView.qml:61
-#, kde-format
+#: src/main.qml:590 src/views/BrowserLayout.qml:252
+#: src/views/collection/CollectionsView.qml:236
+#: src/views/tags/TagsGrid.qml:109
 msgid "About"
 msgstr "Informazioni su"
 
-#: src/views/collection/CollectionView.qml:79
-#, kde-format
-msgid "Toggle sidebar"
-msgstr "Attiva/disattiva la barra laterale"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["454020f568ad8c8b280ff5d7da41d1ce2a5974b5895f6e9cecfb90d1d320e2ef",
+# "contextual:133bd6747e8016d9701e825568a0450a344236f9973c4999dd9d45b57f99d3ab"]]
+#: src/views/settings/SettingsDialog.qml:128
+msgid "Add Source"
+msgstr "Aggiungi sorgente"
 
-#: src/views/collection/CollectionView.qml:85 src/views/player/Playlist.qml:21
-#: src/views/tags/TagsView.qml:38
-#, kde-format
-msgid "No Videos!"
-msgstr "Nessun video."
-
-#: src/views/collection/CollectionView.qml:86
-#, kde-format
-msgid "Add a new video source or open a file."
-msgstr "Aggiungi una nuova fonte video o apri un file."
-
-#: src/views/collection/CollectionView.qml:91
-#, kde-format
-msgid "Open file"
-msgstr "Apri file"
-
-#: src/views/collection/CollectionView.qml:97
-#, kde-format
-msgid "Add sources"
-msgstr "Aggiungi fonti"
-
-#: src/views/collection/PlacesSidebar.qml:60
-#, kde-format
-msgid "Tags!"
-msgstr "Etichette."
-
-#: src/views/collection/PlacesSidebar.qml:61
-#, kde-format
-msgid "Your tags will be listed here"
-msgstr "Le tue etichette verranno elencate qui"
-
-#: src/views/ItemMenu.qml:22
-#, kde-format
-msgid "UnFav it"
-msgstr "Rimuovilo dai preferiti"
-
-#: src/views/ItemMenu.qml:36
-#, kde-format
-msgid "Info"
-msgstr "Informazioni"
-
-#: src/views/ItemMenu.qml:47 src/views/SelectionBar.qml:70
-#, kde-format
-msgid "Share"
-msgstr "Condividi"
-
-#: src/views/ItemMenu.qml:58 src/views/SelectionBar.qml:45
-#, kde-format
-msgid "Queue"
-msgstr "Accoda"
-
-#: src/views/ItemMenu.qml:70
-#, kde-format
-msgid "Select"
-msgstr "Seleziona"
-
-#: src/views/ItemMenu.qml:84
-#, kde-format
-msgid "Show in folder"
-msgstr "Mostra nella cartella"
-
-#: src/views/ItemMenu.qml:97 src/views/SelectionBar.qml:87
-#, kde-format
-msgid "Remove"
-msgstr "Rimuovi"
-
-#: src/views/ItemMenu.qml:109
-#, kde-format
-msgid "Delete file?"
-msgstr "Eliminare il file?"
-
-#: src/views/ItemMenu.qml:111
-#, kde-format
-msgid ""
-"Are sure you want to delete \n"
-"%1"
-msgstr ""
-"Sei sicuro di voler eliminare \n"
-"%1"
-
-#: src/views/player/MPVPlayer.qml:28
-#, kde-format
-msgid "Subtitles"
-msgstr "Sottotitoli"
-
-#: src/views/player/MPVPlayer.qml:46
-#, kde-format
-msgid "Audio Tracks"
-msgstr "Tracce audio"
-
-#: src/views/player/Playlist.qml:22
-#, kde-format
-msgid "Add videos to the playlist."
-msgstr "Aggiungi video alla lista di riproduzione."
-
-#: src/views/SelectionBar.qml:34
-#, kde-format
-msgid "Play"
-msgstr "Riproduci"
-
-#: src/views/SelectionBar.qml:56
-#, kde-format
-msgid "Un/Fav"
-msgstr "Aggiungi/togli dai preferiti"
-
-#: src/views/SelectionBar.qml:63
-#, kde-format
-msgid "Tag"
-msgstr "Etichetta"
-
-#: src/views/SelectionBar.qml:80
-#, kde-format
-msgid "Export"
-msgstr "Esporta"
-
-#: src/views/settings/SettingsDialog.qml:17
-#, kde-format
-msgid "General"
-msgstr "Generale"
-
-#: src/views/settings/SettingsDialog.qml:22
-#, kde-format
-msgid "Volume Step"
-msgstr "Passi del volume"
-
-#: src/views/settings/SettingsDialog.qml:41
-#, kde-format
-msgid "Sorting by"
-msgstr "Ordina per"
-
-#: src/views/settings/SettingsDialog.qml:42
-#, kde-format
-msgid "Change the sorting key."
-msgstr "Modifica la chiave di ordinamento."
-
-#: src/views/settings/SettingsDialog.qml:52
-#, kde-format
-msgid "Title"
-msgstr "Titolo"
-
-#: src/views/settings/SettingsDialog.qml:59
-#, kde-format
-msgid "Date"
-msgstr "Data"
-
-#: src/views/settings/SettingsDialog.qml:66
-#, kde-format
-msgid "Size"
-msgstr "Dimensione"
-
-#: src/views/settings/SettingsDialog.qml:73
-#, kde-format
-msgid "Type"
-msgstr "Tipo"
-
-#: src/views/settings/SettingsDialog.qml:82
-#, kde-format
-msgid "Sort order"
-msgstr "Ordinamento"
-
-#: src/views/settings/SettingsDialog.qml:83
-#, kde-format
-msgid "Change the sorting order."
-msgstr "Modifica l'ordinamento."
-
-#: src/views/settings/SettingsDialog.qml:93
-#, kde-format
-msgid "Ascending"
-msgstr "Crescente"
-
-#: src/views/settings/SettingsDialog.qml:101
-#, kde-format
-msgid "Descending"
-msgstr "Decrescente"
-
-#: src/views/settings/SettingsDialog.qml:112
-#, kde-format
-msgid "Playback"
-msgstr "Riproduzione"
-
-#: src/views/settings/SettingsDialog.qml:117
-#, kde-format
-msgid "Hardware Decoding"
-msgstr "Decodifica hardware"
-
-#: src/views/settings/SettingsDialog.qml:118
-#, kde-format
-msgid "Use the sorting preferences globally for all the tabs and splits."
-msgstr ""
-"Usa le preferenze di ordinamento globalmente per tutte le schede e le "
-"suddivisioni."
-
-#: src/views/settings/SettingsDialog.qml:131
-#, kde-format
-msgid "Audio"
-msgstr "Audio"
-
-#: src/views/settings/SettingsDialog.qml:137
-#, kde-format
-msgid "Preferred Language"
-msgstr "Lingua preferita"
-
-#: src/views/settings/SettingsDialog.qml:138
-#, kde-format
-msgid "Preferred language if available."
-msgstr "Lingua preferita se disponibile."
-
-#: src/views/settings/SettingsDialog.qml:242
-#, kde-format
-msgid "Sources"
-msgstr "Fonti"
-
-#: src/views/settings/SettingsDialog.qml:280
-#, kde-format
-msgid "Add"
-msgstr "Aggiungi"
-
-#: src/views/settings/SettingsDialog.qml:301
-#, kde-format
-msgid "Remove source"
-msgstr "Rimuovi fonte"
-
-#: src/views/settings/SettingsDialog.qml:302
-#, kde-format
-msgid ""
-"Are you sure you want to remove the source: \n"
-" %1"
-msgstr ""
-"Sei sicuro di voler eliminare la fonte: \n"
-" %1"
-
-#: src/views/tags/TagsGrid.qml:21
-#, kde-format
-msgid "No Tags!"
-msgstr "Nessuna etichetta."
-
-#: src/views/tags/TagsGrid.qml:22
-#, kde-format
+#: src/views/tags/TagsGrid.qml:27
 msgid "Add a new tag to start organizing your video collection."
 msgstr ""
 "Aggiungi una nuova etichetta per iniziare ad organizzare la tua collezione "
 "video."
 
-#: src/views/tags/TagsGrid.qml:35
-#, kde-format
-msgid "Filter"
-msgstr "Filtro"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1dc8fd92db4fad5032a485e6e2c196d91625b919908f435a572048883f547e5b",
+# "contextual:d7908a96b669c7f83b17ca2722114907147c4e6207091f19878f23f1c28c6e1c"]]
+#: src/views/collection/CollectionsView.qml:289
+msgid "Add a video source from Settings to browse collections."
+msgstr ""
+"Aggiungi una sorgente video dalle Impostazioni per esplorare le collezioni."
 
-#: src/views/tags/TagsView.qml:39
-#, kde-format
-msgid "There's no videos associated with the tag"
-msgstr "Non ci sono video associati all'etichetta"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ed7c1fd8cadb8043ba92fbf745d98e3eee2272436e74455f84da51738ebc91e4",
+# "contextual:64c6967f23efa61d7336b42668bca6e89e7c5be52faf6b72814d4e90cb372235"]]
+#: src/views/SelectionBar.qml:81
+msgid "Add to Playlist"
+msgstr "Aggiungi alla playlist"
 
-#: src/views/youtube/YouTubeView.qml:26
-#, kde-format
-msgid "Start searching for online videos."
-msgstr "Inizia cercando dei video in linea."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8fc01cc494c0750cd043f8677be085fd267dfd0ee2ba3d51372e530ff0d4f14c",
+# "contextual:0e445fe424d081ec9089506b5ea528a38f0088bf29ec645a21535166ff198ee7"]]
+#: src/views/settings/SettingsDialog.qml:163
+msgid ""
+"Are you sure you want to remove the source:\n"
+"%1"
+msgstr ""
+"Sei sicuro di voler rimuovere la sorgente: \n"
+"%1"
 
-#: src/views/youtube/YouTubeView.qml:44
+#: src/main.qml:548 src/views/player/MPVPlayer.qml:115
+msgid "Audio Tracks"
+msgstr "Tracce audio"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["235f3a6803d14f2d48565af7b14c8b4a60fd98555be4ad02fbb3a5b2ecba318d",
+# "contextual:4f9a3975544cd5abbf77b2e2ab9e21f6d25916434fa66d858a7aa45af3104866"]]
+#: src/views/settings/SettingsDialog.qml:48
+msgid ""
+"Automatically play the next queued video when the current video ends or is "
+"removed."
+msgstr ""
+"Riproduce automaticamente il prossimo video in coda quando il video attuale "
+"termina o viene rimosso"
+
+#: src/main.cpp:121
+msgid "Browse and play your videos."
+msgstr "Sfoglia e riproduce i video."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fb73b0613cd384019efbadfe97eaa338ced1054cd56682a3b1c32c1f7af6e13c",
+# "contextual:4b1c19673fd3dbe0d4c357a32c70f276cdcb68587108b3db0f21bda866cae577"]]
+#: src/main.qml:1498
+msgid "Choose something from your library to start watching."
+msgstr "Scegli qualcosa dalla tua libreria per iniziare a guardare."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a730184d9147580a6e4a7b447ceac91bef74c14916aa634713a601e15e4babe2",
+# "contextual:07fb80c3fc7b03853afaccedbcfbd3b6b843365d4c28506b04805295dd5efbce"]]
+#: src/views/settings/SettingsDialog.qml:73
+msgid "Choose what happens after the current video finishes."
+msgstr "Scegli cosa accadrà dopo la fine del video attuale"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a28a04942884ee5c4f353483dd4f0266c0ef85a3a5313b1c8cbff07915a590b7",
+# "contextual:b2f4d01ec6128cd5d12f821ce22e6e8047875f200461658f47d9d8a1a9698177"]]
+#: src/views/player/Playlist.qml:85
+msgid "Clear playlist"
+msgstr "Cancella la playlist"
+
+#: src/main.cpp:119 src/main.qml:26
+msgid "Clip"
+msgstr "Clip"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e4a3f3a34b36a5e22038e3ac3d5752d872cc845657299456d56266a2bd12a393",
+# "contextual:3c491f8aba8f6dd30afc48641702d22fa06475c15dfeb96a233d239632eb91c3"]]
+#: src/views/settings/ShortcutsDialog.qml:217
+msgid "Close Sidebar or Exit Full Screen"
+msgstr "Chiudi la barra laterale o esci dalla modalità a schermo intero"
+
+#: src/models/tagsmodel.cpp:13
+msgid "Collection"
+msgstr "Collezione"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f7c03b108a27d334185ee7bf281a96738ef7299c3065c70b7c48cae8ac6df3ef",
+# "contextual:65c9a86531e3e66f473c33e40fdca718047d94a820d0ba81123816dd81dc3ccb"]]
+#: src/views/settings/ShortcutsDialog.qml:31
+msgid "Collections"
+msgstr "Collezioni"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7061cbae10cfae130c6cabb3ecc1a9931de225769c8fbfa11fe767116f57d875",
+# "contextual:2a00b7839f08630efa3e2d30a13786bc574a02ec284684c3873be6057d497d16"]]
+#: src/views/ItemMenu.qml:31
+msgctxt "@action:inmenu"
+msgid "Copy Path to Clipboard"
+msgstr "Copia percorso nella clipboard"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3fc4f7339ef1228b60625e57f2d864b36e60486dbeb614e061e5aa22bcb8b4fa",
+# "contextual:37d03ac2f75c4278c5cdfa6c57fecb1a8d61a48f0e60918d6f1ef9ee28b41477"]]
+#: src/views/player/Playlist.qml:216
+msgid "Could not open playlist"
+msgstr "Non è possibile aprire la playlist"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8cc66112f3ce8b2314051644736553556371899fa1e7feff79729be16ab0293f",
+# "contextual:1a68bbe533813552b7d7b1fa348c9d6dcf9b43c2ae73d2edd62a739719271cf5"]]
+#: src/views/player/Playlist.qml:245
+msgid "Could not save playlist"
+msgstr "Non è possibile salvare la playlist"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1f33b6f751ad2ff857d9463753db94d1165907acea41dd96dfcaf1ceb0cac80b",
+# "contextual:d7b6ab240b402f5a8203f91615ebb935daa9dce890d9098ef978eb795b7f672a"]]
+#: src/main.qml:510
+msgid "Crop to Screen"
+msgstr "Tagliare l’immagine alla dimensione dello schermo"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e072ebd81820bac91875c45b9fba2cf03fb3f15d57fd1129769820267be1e9b2",
+# "contextual:a51b3362e1ffc371d8a9e364f0576d857f631b9eea3246a9ad0df247949f3776"]]
+#: src/main.qml:842 src/main.qml:986 src/views/BrowserLayout.qml:33
+#: src/views/BrowserLayout.qml:168
+#: src/views/collection/CollectionsView.qml:152 src/views/tags/TagsGrid.qml:76
+msgid "Date (Newest)"
+msgstr "Data (più recente)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3189df105ff9b113219b55c76d00f73e0a849beb9a6c50485cb7accefde2a731",
+# "contextual:159a9f8280e2a364804fe3d8780632aeddbe2873a0422533603db17f5f113ff1"]]
+#: src/main.qml:855 src/main.qml:995 src/views/BrowserLayout.qml:34
+#: src/views/BrowserLayout.qml:181
+#: src/views/collection/CollectionsView.qml:165 src/views/tags/TagsGrid.qml:77
+msgid "Date (Oldest)"
+msgstr "Data (più antica)"
+
+#: src/main.cpp:126 src/main.cpp:127
+msgid "Developer"
+msgstr "Sviluppatore"
+
+#: src/models/tagsmodel.cpp:11
+msgid "Downloads"
+msgstr "Scaricamenti"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["71e84eebe6c8439ef2df28bdd642ad206ef9740dde2245974e041806994af54d",
+# "contextual:989e1d0e0c54c13ffe54ffaeaba898d6ef785ebb696b1f020ccce115cbe7381d"]]
+#: src/main.qml:487
+msgid "Exit Full Screen"
+msgstr "Uscire da modalità schermo intero"
+
+#: src/models/tagsmodel.cpp:10
+msgid "Favorites"
+msgstr "Preferiti"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["110704e97ec139574b06bb7cae9cc92a9cee33b0c6f3f07071237c7509df5954",
+# "contextual:1db4eb23b41fd4afe04ab4584864be9f29d27f3008d2fdcd8e0e1978bba5fad5"]]
+#: src/main.qml:298
+msgid "File Information"
+msgstr "Informazioni sul file"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["11ea31f617da663df4bd59c5b900446e9eb87a6aa30f7ed16a4e8b8b2d76d7d7",
+# "contextual:da3e87f8a14c679bd84cf1525808761dd82afde410d19d5314d7d62ba5e17b90"]]
+#: src/main.qml:500
+msgid "Fit to Screen"
+msgstr "Adattare allo schermo"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dfd986c06545a4be3d9c99ccae34e1e30663295b5ccbc126137353ad060d4c26",
+# "contextual:989e1d0e0c54c13ffe54ffaeaba898d6ef785ebb696b1f020ccce115cbe7381d"]]
+#: src/main.qml:487
+msgid "Full Screen"
+msgstr "Schermo intero"
+
+#: src/views/settings/SettingsDialog.qml:17
+#: src/views/settings/ShortcutsDialog.qml:186
+msgid "General"
+msgstr "Generale"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e168e0a81b5bbcefb385220d7656f2cf2debe0a0e5cbc6e93f65ac082e7924b7",
+# "contextual:dda8946553e11881d5e2db9d23940b80b5bc94f706ed0a2cd28f68f7e551e14e"]]
+#: src/views/settings/ShortcutsDialog.qml:14
+msgid ""
+"Global shortcuts for opening media and switching between Clip sections."
+msgstr ""
+"Comandi rapidi per aprire i file multimediali e passare tra le sezioni delle"
+" clip"
+
+#: src/views/settings/SettingsDialog.qml:21
+msgid "Hardware Decoding"
+msgstr "Decodifica hardware"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["997d4939e65066e9c7a701cb1cc9e4cd622d09976d17ea0687fb0bb1b30a0e29",
+# "contextual:f035eca7d4564614a4dd4b8debfcc938aa208c59fd4ad99138bcd81289a74abd"]]
+#: src/views/settings/SettingsDialog.qml:34
+msgid "Hide Player Chrome in Full Screen"
+msgstr ""
+"Nascondi la barra degli strumenti e i controlli di riproduzione quando si "
+"guardano video in modalità full screen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["64a823b731d459eb202d3f8a3cfe171110395659569ab52e80a2b0013cecb076",
+# "contextual:2973b7132969a25ca4940ff4d4f1510f8aea7c17439da9bb786fda3e7cb6a072"]]
+#: src/views/settings/SettingsDialog.qml:35
+msgid ""
+"Hide the header and playback controls while watching videos in full screen."
+msgstr ""
+"Riproduce casualmente un video in coda quando si scorre avanti o indietro "
+"nella playlist"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c9169c12cba9cf64fb4df0cc828ac37e2301064779a42d49e63e1a7c99db956d",
+# "contextual:d765fd022bada84a204f7715dd14f5ee56989f8602a91164b0de72b468f76e8b"]]
+#: src/main.qml:679 src/views/settings/ShortcutsDialog.qml:13
+msgid "Library"
+msgstr "Biblioteca"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["07289c03286bcb27f90893b2e8b517aa95d9c8cf28d959a08c90021068c85688",
+# "contextual:c0f24c835ccd377952bad7b8c418ae1f64200bcb26d5ba69a0c1e9c97fee99fa"]]
+#: src/main.qml:308
+msgid "Metadata"
+msgstr "Metadati"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9243f82f3eba0e0bb79925016dbef33ebbd6a4aaf6edb930134bd50f4eb9b3f6",
+# "contextual:af4bdc2b2845d505f8671b70e36be448be44ee28d058eab996a83e804dba048f"]]
+#: src/main.qml:331
+msgid "Modified"
+msgstr "Modificato"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["99a87278b3f6a762275f04a236ec24114752e7b2f2eaeb43672a6640b372ca17",
+# "contextual:2027ce3d672646296e1f0069565843c14e418e54ee55301ccf4abeccfe4078fc"]]
+#: src/views/settings/ShortcutsDialog.qml:171
+msgid "Mute"
+msgstr "Muto"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5086900635fec3efdf730450a45b60a3f56059cf37e68369ac7c4b8eeeca3db5",
+# "contextual:544e70294046ff01078ddf1482cf8f3302b2e2763faa4572d8fc90b7ca38f254"]]
+#: src/main.qml:312
+msgid "Name"
+msgstr "Nome"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e21e118b6ce8a385d309ba232202e19be14bcdb3a12d2e9638199f41be97e60c",
+# "contextual:b80bc6bef96fd4f96fcb05620511cded81bacf4d03b6e6f97a681606e2842f15"]]
+#: src/main.qml:968 src/views/tags/TagsGrid.qml:74
+msgid "Name (A-Z)"
+msgstr "Nome (A-Z)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6d0a28711618264bf040b0608bb46fb9cc12f800728b5dfedd705d87debf5af4",
+# "contextual:d496d44eb4fd3dd45d119d3246bce526ac9ca3d26471d151ea6b8b01727cf267"]]
+#: src/main.qml:977 src/views/tags/TagsGrid.qml:75
+msgid "Name (Z-A)"
+msgstr "Nome (Z-A)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7d1bcc0e8cdfd2c60ac3061ee7e7994d17e36496125d1927f568b6c9db54cb9e",
+# "contextual:15f7e4400e8864370da7cd2b5ede69b82de0e558f495f4b124742eaa60b7c5e0"]]
+#: src/views/collection/CollectionsView.qml:288
+msgid "No Sources!"
+msgstr "Nessuna sorgente!"
+
+#: src/views/tags/TagsGrid.qml:26
+msgid "No Tags!"
+msgstr "Nessuna etichetta."
+
+#: src/views/collection/CollectionView.qml:19
+#: src/views/collection/CollectionsView.qml:362 src/views/tags/TagsView.qml:40
+msgid "No Videos!"
+msgstr "Nessun video."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1be0efe249f686fec432919ae374c2c35f4031ae21a2ec73f9e065c7a2cd6729",
+# "contextual:fddc42840e3a4e8cf96e0d55798ac893d80a2cd97ae9584322f4de509d286b83"],
+# ["f8cd300f8decc95a067c553358e4d63e86ba32ee63bf10515b89edf92294acac",
+# "contextual:e71fc4c69e4e4211c8a66e45aef3577991bcb860016e2fe40b0391ba69d4c0c1"]]
+#: src/views/collection/CollectionsView.qml:379
+msgid "No videos."
+msgid_plural "%1 videos"
+msgstr[0] "Non ci sono video."
+msgstr[1] "%1 video"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9fdad393e9854ee882aebd35204da13885462a648a2bf1f832844ae618fdd3a4",
+# "contextual:8abf6e0bde47d034eaa67a711ad4f397705f54947fbc311cc78a3be24fc5cceb"]]
+#: src/views/collection/CollectionView.qml:20
+msgid "Nothing here."
+msgstr "Niente qui."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c2fba499eaa93aba9b630ae984d98dc3844a7c6ec2974a9f289db116e33945e8",
+# "contextual:f8c9f551c576e37e323f2e0bab47d89638aeff50b919c10efc5a2b042e210c7f"]]
+#: src/views/settings/SettingsDialog.qml:79
+msgid "Off"
+msgstr "Disattivo"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["52ff5de472ca99fa0c3e4aa2ee6ac05656d9d48822e4b238b0ea97bbb1d5f5f3",
+# "contextual:e6cc62c78f42a7b36afda1f6f32bb14de47113b7f8669fcb799736f99ef2981a"]]
+#: src/views/settings/ShortcutsDialog.qml:18
+msgid "Open Files"
+msgstr "Apri i file"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["624552e508ad1d3088ab5e5b80f2beb179fd5e95482177f01c30936e72637914",
+# "contextual:95537a24e6538aef796a48b6202b16457635210a871a2ccc6babbb6f0065072d"]]
+#: src/views/player/Playlist.qml:32
+msgid "Open playlist from file"
+msgstr "Apri la playlist da un file"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9ea2e0562fb5f020eaefda59f7dd59024d9db97e6cda52e4866a125743837854",
+# "contextual:4befcf70ee88df83766d918ffc87b70dac0fff72b790a46406e7fb2dfb13e2df"]]
+#: src/main.qml:337
+msgid "Path"
+msgstr "Percorso"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9bd4d1e04ad51df3a378f6508defef66d33374ce17d74f35d25117d3ab85f50c",
+# "contextual:eb3acc993066a3ad8e65c88ba250fe3e6a608e1830f93ee0ee1006776d6b155f"]]
+#: src/main.qml:1479
+msgid "Pause"
+msgstr "Pausa"
+
+#: src/main.qml:1371 src/main.qml:1472 src/views/SelectionBar.qml:66
+msgid "Play"
+msgstr "Riproduci"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["64a823b731d459eb202d3f8a3cfe171110395659569ab52e80a2b0013cecb076",
+# "contextual:3995eb4616ae87279428c352848fbaa6ec7927f5501a492d2bec9cbfec5168c0"]]
+#: src/views/settings/SettingsDialog.qml:60
+msgid ""
+"Play a random queued video when moving forward or backward through the "
+"playlist."
+msgstr ""
+"Riproduce casualmente un video in coda quando si scorre avanti o indietro "
+"nella playlist"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4bf5e198312513792f3882e422507dc084576e7fd288548dc394e325c73a998e",
+# "contextual:05a5444f184a552d3ddb2d3cedc2a649fe6bae825c9952e9de53eb16f7d36a86"]]
+#: src/views/settings/ShortcutsDialog.qml:80
+msgid "Play or Pause"
+msgstr "Play o Pausa"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9c54203e26bb4dc1e51c3e8b5c58e5170c5f3cdaf917a1bd047a7462f9c2ef2b",
+# "contextual:52ffc03ac3794ea15588dec3472792344eddea2f54c92aec169b3d56747d4a44"]]
+#: src/views/player/Playlist.qml:100
+msgid "Play videos from your library to build a playlist."
+msgstr "Gioca i video dalla tua libreria per creare una playlist"
+
+#: src/views/settings/ShortcutsDialog.qml:75
+msgid "Playback"
+msgstr "Riproduzione"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9a32ee4424481445adefdadf27badc98bb58c36d2ba5d3c9aac5987f1bcd20d1",
+# "contextual:46e749ff3d90a44ff46884b1031083c105c8a4503f91bfcca2da0299cd179040"]]
+#: src/views/player/Playlist.qml:76
+msgid "Playback mode: Normal"
+msgstr "Modalità di riproduzione: Normale"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["21b392dfededb174221477fc188154948e51c9c432eb9df1c6daf0521323c602",
+# "contextual:46e749ff3d90a44ff46884b1031083c105c8a4503f91bfcca2da0299cd179040"]]
+#: src/views/player/Playlist.qml:76
+msgid "Playback mode: Shuffle"
+msgstr "Modalità di riproduzione: Shuffle"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7204577cfb21bdea777dd12f48e1fcf220020c4be22bd2a4039a26592f621186",
+# "contextual:febf51ee0b4820137da328b7cd2b317bede79a15ca62045083abf47a3c52f8f0"]]
+#: src/main.qml:689 src/views/settings/ShortcutsDialog.qml:59
+msgid "Playlist"
+msgstr "Pianifica riproduzione"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a9c31269077d30b21113c63523930b21ab23a0e8cef01c069c35bb01dad4e9bb",
+# "contextual:2bc858bbbcc2de24cfe93a77224977bb466e3f062058587b7372311121b25809"]]
+#: src/views/settings/SettingsDialog.qml:47
+msgid "Playlist Autoplay"
+msgstr "Autoplay della playlist"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b059c93e6a916aaef680dfb1dc3294fbd3a4453415973200f7ebc606c63ae5d8",
+# "contextual:464e40555155d15c6fec3bdd35f1acfd6a821524964000b302d795a65468642b"]]
+#: src/views/player/Playlist.qml:99
+msgid "Playlist is Empty"
+msgstr "La playlist è vuota"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2980aea8830d3936448a277864e0e98ba32c46471ef036169a9fa3f603108132",
+# "contextual:be218275c8a6626570752e6e1241e2edc58d0963dada537b247d8d9e18db5571"]]
+#: src/views/player/Playlist.qml:214
+msgid "Playlist loaded"
+msgstr "Lista caricata"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["70c7f24fce2dcdf5302801a62f803c345a4413b6dd9d72454d5676a739400c8f",
+# "contextual:8c9b4327d7926607673b69b060bfd34ed61ba91e0b2220bd2ecfb76211a562f3"]]
+#: src/views/player/Playlist.qml:243
+msgid "Playlist saved"
+msgstr "Lista salvata"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["00057111cc0453d02099fe9d749a908c51cdd6f0e2a37ce9cf9e44b1f09471e5",
+# "contextual:fb6b402b6ecb6438dcf35d842326a8d43b85a0936ca126daeb9bb1471ec8715a"]]
+#: src/main.qml:1495
+msgid "Ready to Play"
+msgstr "Pronto per la riproduzione"
+
+#: src/views/SelectionBar.qml:110 src/views/settings/SettingsDialog.qml:167
+msgid "Remove"
+msgstr "Rimuovi"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7efe336bd548c1eb2ddfa0bd4cb809ee7210f0896649795e33cfe51d34e0d8b5",
+# "contextual:2776d273873daf886d5f5bb6a6084f88eeb800cea0f05daf22fdb81226915ff0"]]
+#: src/views/ItemMenu.qml:62
+msgctxt "@action:inmenu"
+msgid "Remove"
+msgstr "Elimina"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f3362555ac87d558fa5d813096b886183c2c1ec6f4cc52866446802e212eb000",
+# "contextual:98fb86cfccc616e5de4c1604db6e341ec50c8f29539e946f461967cdbb821905"]]
+#: src/views/settings/SettingsDialog.qml:162
+msgid "Remove Source"
+msgstr "Rimuovere la sorgente"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1f92bce1eb53206d46f3fb9b3fc8b2ba1e58a5c0911c4dee846f3ce799f11878",
+# "contextual:4747907049519a445a2652efca58e295c9c36841ea3cfefb4390dafd77e35ad5"]]
+#: src/views/player/Playlist.qml:61
+msgid "Repeat: All"
+msgstr "Ripeti: Tutti"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["73374b60a081b4fc6cdedc2f78ddf34a4563997ffa829d8a4dc6d26efb3e8eeb",
+# "contextual:50bfc6055ed9ff5f320494c03acabd798651a06ea0f6fa0dd321eb54c2a1d45a"]]
+#: src/views/player/Playlist.qml:64
+msgid "Repeat: Off"
+msgstr "Ripeti: Disattivo"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6c5fa8da704d9a83f3b9bd8e2ca81307a652e56ab4af8eaf3b81bd7c3f1f6f73",
+# "contextual:ddbb211757c94ced218170f4fbff45430989589161991705f5099d47ae5e324c"]]
+#: src/views/player/Playlist.qml:63
+msgid "Repeat: One"
+msgstr "Ripeti: Uno"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ef41b8c4b2eecf06fcab61b3d663ccd6f3634a8eb01776d06498c46c18bd87f2",
+# "contextual:e6c08882a87e24430caaaf234854c9d379ce7e95b3e47d1214df0d9640a48992"]]
+#: src/views/settings/SettingsDialog.qml:72
+msgid "Replay"
+msgstr "Ripetere"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["60a25e5046225fed9119fed8e1275edef0be422fffb82a2cdcce3879b18285dd",
+# "contextual:ac7bc7ce3954138e01d72cf09cc2c572e9c43b616aab0bda49f74548f9d34dd8"]]
+#: src/views/settings/SettingsDialog.qml:81
+msgid "Replay All"
+msgstr "Ripetere tutto"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4cea79bdb4fc484cb06f12c29794853340f78f5cc0b7474e3b32b93cfdcabb94",
+# "contextual:9dc43f529b57a471d5400abe78170e8083c412b2878e0c614f57fa403cbfeca7"]]
+#: src/views/settings/SettingsDialog.qml:80
+msgid "Replay One"
+msgstr "Ripetere uno"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c724380068e072489db22b11f55bc4bfa2d1dc85ce73c4265407e09509ccc8d9",
+# "contextual:74f483e4efe693fbd5632fa46d28c3261e8924a47fb569728f4d757661eab9e7"]]
+#: src/views/player/Playlist.qml:41
+msgid "Save playlist to file"
+msgstr "Salva la lista in file"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["14980ca5888a93fae2212e2376c57d54ec74bfa9c90f6e2c8bbe1314580de4f5",
+# "contextual:6f080a6123c08c1d88cf5e6982156d9cea8e8adb5ed7845eef6d60cd47d66740"]]
+#: src/views/collection/CollectionsView.qml:110
+msgid "Search collections"
+msgstr "Cerca le collezioni"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0a2b2f264ab97d627b0fe3082b9c58c573cb3444bd75ea840efbe6a99cec52e7",
+# "contextual:21aa3e04406d707343c43224f2077a72968c0a402fe530e825d327a3cb89bb16"]]
+#: src/main.qml:785
+msgid "Search library"
+msgstr "Cerca nella libreria"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c0efa329f0689741a386041ea2b4aec8019cfe7fa2daf1d95a59adbcf424125c",
+# "contextual:03ddfc5799151a58d6c29e5e4c1280d9af16cdbe95d887781e86e3633d29ad92"]]
+#: src/main.qml:937
+msgid "Search tags"
+msgstr "Cerca per tag"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b5c0ff9fb6424e5818a459a0284c116b5e94edf6ec968e98e2d303fff169d1d2",
+# "contextual:1901a0df69d402f202013ea0f1c37e7f0604bd6d2716694a5dbfa312e56edea3"]]
+#: src/main.qml:785 src/main.qml:937 src/views/BrowserLayout.qml:17
+#: src/views/collection/CollectionsView.qml:110
+msgid "Search videos"
+msgstr "Cerca video"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["faea60f659aaf952539b311cffd4f12bdf65c30045447899c3a2097c01d41fe1",
+# "contextual:66501604f5bd196f0adb049dfd14802380a74f6e75e2273956267d723e9432b2"]]
+#: src/views/settings/ShortcutsDialog.qml:119
+msgid "Seek Backward 10 Seconds"
+msgstr "Avanza di 10 secondi"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8d6eb8a508fb9148b609a652248771d5359008879e89ba73ea3227793ebf4ff7",
+# "contextual:985f5b2a78682a4095ffdf765110be6a50df4ba3136e673c3d7876b58276722e"]]
+#: src/views/settings/ShortcutsDialog.qml:93
+msgid "Seek Backward 5 Seconds"
+msgstr "Avanza di 5 secondi"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["432be379ee2f108a8bbad0039e16b16091212812edfb91cf75786bfefddb43bb",
+# "contextual:e8a0aa4c3dc23dbcef3e108078971d901e68c24d8ab91e979618331157631447"]]
+#: src/views/settings/ShortcutsDialog.qml:132
+msgid "Seek Forward 10 Seconds"
+msgstr "Avanzare di 10 secondi"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["96eefae30fe188cf9adff9ab9ba1046610bfd3423e4a70028603fbe67e1abcb3",
+# "contextual:75354800e506e29a873c0d30f78af5187556bea99af59bb0f2b4532d7d4840f5"]]
+#: src/views/settings/ShortcutsDialog.qml:106
+msgid "Seek Forward 5 Seconds"
+msgstr "Avanzare di 5 secondi"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5b62ee34518be4e828964d7007e534850aacbe60d68a337d68c007da0eb6dc69",
+# "contextual:4b850488b15ab9c17b2fcd2139b32df4714500d6b9210032e31f5514e12fc40d"]]
+#: src/views/ItemMenu.qml:15
+msgctxt "@action:inmenu"
+msgid "Select"
+msgstr "Seleziona"
+
+#: src/main.qml:583 src/views/BrowserLayout.qml:245
+#: src/views/collection/CollectionsView.qml:229
+#: src/views/tags/TagsGrid.qml:102
+msgid "Settings"
+msgstr "Impostazioni"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["46e978d0c19397c7d0318f6440950c15e046f5841a0feb03c35fdc68e1dfc68a",
+# "contextual:8b1703be5401da72cc8335853b507ebe0ce9f3b272dd9a303bb872333bf44324"]]
+#: src/main.qml:576 src/views/settings/ShortcutsDialog.qml:9
+msgid "Shortcuts"
+msgstr "Shortcuts"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cfb0d84b57a3ebb3ca6d0ddfa52a675cb10c2f6f336064af24b9340dcc67f8aa",
+# "contextual:58aa9ad4520511924a1f2d476b82c2ede4323fea3e2afc485176605da36f1a51"]]
+#: src/views/settings/ShortcutsDialog.qml:76
+msgid "Shortcuts available while the player view has focus."
+msgstr ""
+"I tasti di scelta rapida sono disponibili quando la vista del player è "
+"selezionata"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8bc060f3b9c1e166fcdcbaec26fa5101199e3ab5c802fc5c3dc8672609ab1259",
+# "contextual:437606925f8fb7c76b09560321842ad31faf9053f864717f0d8234040c62eefb"]]
+#: src/views/settings/ShortcutsDialog.qml:190
+msgid "Show Shortcuts"
+msgstr "Mostra i tasti di scelta rapida"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9a22738f3518f5139924e97a92a3c7f7ab668dc3e4d86e4053d733e3e333cd9d",
+# "contextual:ab0e0194e7df501b0c00f480b2f55a1e9a7ea211c1d392d3b94ed99561a24938"]]
+#: src/views/settings/SettingsDialog.qml:59
+msgid "Shuffle Playback"
+msgstr "Ascolto casuale dei video della playlist"
+
+#: src/main.qml:325
+msgid "Size"
+msgstr "Dimensione"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4dc105872b14488b17872b1f294707530b925d765336cfb87ff95ac66c87d249",
+# "contextual:7e8b905faf90f6c11722696dbfe1d9c99df77644c14a837722284f63f60621b8"]]
+#: src/main.qml:881 src/views/BrowserLayout.qml:36
+#: src/views/BrowserLayout.qml:207
+#: src/views/collection/CollectionsView.qml:191
+msgid "Size (Largest)"
+msgstr "Dimensioni (Massime)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cdbb8ad37c1cc0f9a839882176ad26a6923e66fc643f77efdaecffe729ec9ecc",
+# "contextual:0d1cbb9401c736699a72297c3b280c45b05bcf59262771a257f653604dfef7ee"]]
+#: src/main.qml:868 src/views/BrowserLayout.qml:35
+#: src/views/BrowserLayout.qml:194
+#: src/views/collection/CollectionsView.qml:178
+msgid "Size (Smallest)"
+msgstr "Dimensioni (Minime)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e3eb32a752001be74df5dd5d08fe5e7627fe4ed7abf621850d3966cd11f4f8b9",
+# "contextual:b7b2fe0747b48cf62c4ba0773b3ccf38f54e542496edebaa44ed9963970ac948"]]
+#: src/views/tags/TagsGrid.qml:62
+msgid "Sort"
+msgstr "Ordina"
+
+#: src/views/settings/SettingsDialog.qml:91
+msgid "Sources"
+msgstr "Fonti"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["11ea31f617da663df4bd59c5b900446e9eb87a6aa30f7ed16a4e8b8b2d76d7d7",
+# "contextual:7263a8a1194c067e995dca32209a2018ebb6c0d247ceb5b3dc525092fc830bde"]]
+#: src/main.qml:520
+msgid "Stretch to Screen"
+msgstr "Adattare allo schermo"
+
+#: src/main.qml:539 src/views/player/MPVPlayer.qml:83
+msgid "Subtitles"
+msgstr "Sottotitoli"
+
+#: src/views/SelectionBar.qml:96
+msgid "Tag"
+msgstr "Etichetta"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9fe5b72aa9003436213f15e41eb27fae74ff48cf9940ee9ad92d1a907466366c",
+# "contextual:29535fe80640005d046bc45f75daebcde6efc76ca9f345653f69d5849612a924"]]
+#: src/views/ItemMenu.qml:47
+msgctxt "@action:inmenu"
+msgid "Tag"
+msgstr "Etichetta"
+
+#: src/main.qml:684 src/models/tagsmodel.cpp:20 src/models/tagsmodel.cpp:58
+#: src/views/settings/ShortcutsDialog.qml:45
+msgid "Tags"
+msgstr "Etichette"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a6dace744852d66db26213b79a633891bd316110adce0b4237fdafd232533aba",
+# "contextual:c9209dc9fc65b3192e03cf2fead48baa8b9bc8e12b1fc4bfd6d7deb6f53257c2"]]
+#: src/views/tags/TagsView.qml:41
+msgid "There are no videos associated with this tag."
+msgstr "Non sono presenti video associati a questo tag."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3827e463a0b1749ee2a19451cd48dfe3e8afa0eb790e20e25b6dace4589010a2",
+# "contextual:3af3502816011e96f4b9624007edeb77ff6008df77cae446ff41c7fa553e298e"]]
+#: src/views/collection/CollectionsView.qml:363
+msgid "There are no videos in this collection."
+msgstr "Non ci sono video in questa collezione."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8a3683b03a2fd4a10b38032ead33ad97d47444d2b34ac3e6018ede6a785e6b22",
+# "contextual:6ca145cce8f7b3b5146be486c088da2892cf166c7d05be2e5c1458e6aa9fba4e"]]
+#: src/main.qml:816 src/views/BrowserLayout.qml:31
+#: src/views/BrowserLayout.qml:142
+#: src/views/collection/CollectionsView.qml:126
+msgid "Title (A-Z)"
+msgstr "Titolo (A-Z)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e81ff68c4537193da360aa03be7f41682f49feb45476800af2ca94923354c2b0",
+# "contextual:8a378ea24ae1e683d41842d1451b7fafa6755cf68c8feff7a7a9be667e0a96db"]]
+#: src/main.qml:829 src/views/BrowserLayout.qml:32
+#: src/views/BrowserLayout.qml:155
+#: src/views/collection/CollectionsView.qml:139
+msgid "Title (Z-A)"
+msgstr "Titolo (Z-A)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c403f7badd9746a44b32307e0fecef8c9182b519a59e1f8e533f550643d0078a",
+# "contextual:ffa054879cdbdd2bf8f549884e461ada9becf487ebc65a1d8e767ea88a5d414d"]]
+#: src/views/settings/ShortcutsDialog.qml:204
+msgid "Toggle Full Screen"
+msgstr "Attivare/Disattivare lo schermo intero"
+
+#: src/main.qml:469
+msgid "Toggle sidebar"
+msgstr "Attiva/disattiva la barra laterale"
+
+#: src/main.qml:319
+msgid "Type"
+msgstr "Tipo"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["596822a105f68f371dfec696c7da20a15c3088fa564f6e5d07fff6ba8a3ec843",
+# "contextual:2b5451027c2ccb328d5c69df5ce15d0ff7e4ff8f1a0bc8dca81b1363a3b8262c"]]
+#: src/main.qml:894 src/views/BrowserLayout.qml:37
+#: src/views/BrowserLayout.qml:220
+#: src/views/collection/CollectionsView.qml:204
+msgid "Type (A-Z)"
+msgstr "Tipo (A-Z)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["75022541ba47a553cd8be0568861bb29ab5166fd84de9ca9a24148fd09b31e03",
+# "contextual:86b5bfe924d836e4574d95b84162de8457c5d7df66ecbec954d2fd6fc07e5833"]]
+#: src/views/settings/SettingsDialog.qml:22
+msgid "Use hardware acceleration for playback when available."
+msgstr ""
+"Utilizzare l’accelerazione hardware per la riproduzione, se disponibile"
+
+#: src/models/tagsmodel.cpp:12
+msgid "Videos"
+msgstr "Video"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["139b31cab2e55098cd10cce98fe748cf310404a042174baca843fea90a85b949",
+# "contextual:c8fdd0226505a0ff4db9f9fae7d95caefbe1f3f8f21f36faa48d99c71ec57d58"]]
+#: src/views/settings/ShortcutsDialog.qml:158
+msgid "Volume Down"
+msgstr "Abbassare il volume"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["05fc6f79a9e8389aa2e8daa772c95fdecdf76e6404b0bfdb7cccc99452234c80",
+# "contextual:5ef1790592b22f3cc7bb391496fca9468d2df25235c559a17bec1ff637e4af96"]]
+#: src/views/settings/ShortcutsDialog.qml:145
+msgid "Volume Up"
+msgstr "Alzare il volume"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["118e6e84321092061325b12402385d11f80f7e1bca1675723c1d2bcd97ace7c6",
+# "contextual:25e7b766cd647c1844cd6cad8950af33c5951d83fd9972549e1441c58e031310"]]
+#: src/main.cpp:123
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr "© %1 Realizzato da Nitrux | Costruito con MauiKit"
+
 #, kde-format
-msgid "Search..."
-msgstr "Cerca..."
+#~ msgid "Custom API Key"
+#~ msgstr "Chiave API personalizzata"
+
+#, kde-format
+#~ msgid "Search results"
+#~ msgstr "Risultati della ricerca"
+
+#, kde-format
+#~ msgid "No Results!"
+#~ msgstr "Nessun risultato."
+
+#, kde-format
+#~ msgid "Try with another query"
+#~ msgstr "Prova con un'altra interrogazione"
+
+#, kde-format
+#~ msgid "Search videos..."
+#~ msgstr "Cerca video..."
+
+#, kde-format
+#~ msgid "Delete files?"
+#~ msgstr "Eliminare i file?"
+
+#, kde-format
+#~ msgid "Are sure you want to delete %1 files"
+#~ msgstr "Sei sicuro di voler eliminare %1 file?"
+
+#, kde-format
+#~ msgid "Delete"
+#~ msgstr "Elimina"
+
+#, kde-format
+#~ msgid "Cancel"
+#~ msgstr "Annulla"
+
+#, kde-format
+#~ msgid "Open URL"
+#~ msgstr "Apri URL"
+
+#, kde-format
+#~ msgid ""
+#~ "Enter any remote location, like YouTube video URLs, or from other services "
+#~ "supported by MPV."
+#~ msgstr ""
+#~ "Inserisci una posizione remota, ad esempio URL di video su YouTube o su "
+#~ "altri servizi supportati da MPV."
+
+#, kde-format
+#~ msgid "Now playing"
+#~ msgstr "In riproduzione"
+
+#, kde-format
+#~ msgid "Nothing Here!"
+#~ msgstr "Non c'è niente qui."
+
+#, kde-format
+#~ msgid "Open a new video from your collection or file system."
+#~ msgstr "Apri un nuovo video dalla tua collezione o dal file system."
+
+#, kde-format
+#~ msgid "Toggle SideBar"
+#~ msgstr "Attiva o disattiva la barra laterale"
+
+#, kde-format
+#~ msgid "Search %1 video"
+#~ msgid_plural "Search %1 videos"
+#~ msgstr[0] "Cerca un video"
+#~ msgstr[1] "Cerca %1 video"
+
+#, kde-format
+#~ msgid "Add a new video source or open a file."
+#~ msgstr "Aggiungi una nuova fonte video o apri un file."
+
+#, kde-format
+#~ msgid "Open file"
+#~ msgstr "Apri file"
+
+#, kde-format
+#~ msgid "Add sources"
+#~ msgstr "Aggiungi fonti"
+
+#, kde-format
+#~ msgid "Tags!"
+#~ msgstr "Etichette."
+
+#, kde-format
+#~ msgid "Your tags will be listed here"
+#~ msgstr "Le tue etichette verranno elencate qui"
+
+#, kde-format
+#~ msgid "UnFav it"
+#~ msgstr "Rimuovilo dai preferiti"
+
+#, kde-format
+#~ msgid "Info"
+#~ msgstr "Informazioni"
+
+#, kde-format
+#~ msgid "Share"
+#~ msgstr "Condividi"
+
+#, kde-format
+#~ msgid "Queue"
+#~ msgstr "Accoda"
+
+#, kde-format
+#~ msgid "Select"
+#~ msgstr "Seleziona"
+
+#, kde-format
+#~ msgid "Show in folder"
+#~ msgstr "Mostra nella cartella"
+
+#, kde-format
+#~ msgid "Delete file?"
+#~ msgstr "Eliminare il file?"
+
+#, kde-format
+#~ msgid ""
+#~ "Are sure you want to delete \n"
+#~ "%1"
+#~ msgstr ""
+#~ "Sei sicuro di voler eliminare \n"
+#~ "%1"
+
+#, kde-format
+#~ msgid "Add videos to the playlist."
+#~ msgstr "Aggiungi video alla lista di riproduzione."
+
+#, kde-format
+#~ msgid "Un/Fav"
+#~ msgstr "Aggiungi/togli dai preferiti"
+
+#, kde-format
+#~ msgid "Export"
+#~ msgstr "Esporta"
+
+#, kde-format
+#~ msgid "Volume Step"
+#~ msgstr "Passi del volume"
+
+#, kde-format
+#~ msgid "Sorting by"
+#~ msgstr "Ordina per"
+
+#, kde-format
+#~ msgid "Change the sorting key."
+#~ msgstr "Modifica la chiave di ordinamento."
+
+#, kde-format
+#~ msgid "Title"
+#~ msgstr "Titolo"
+
+#, kde-format
+#~ msgid "Date"
+#~ msgstr "Data"
+
+#, kde-format
+#~ msgid "Sort order"
+#~ msgstr "Ordinamento"
+
+#, kde-format
+#~ msgid "Change the sorting order."
+#~ msgstr "Modifica l'ordinamento."
+
+#, kde-format
+#~ msgid "Ascending"
+#~ msgstr "Crescente"
+
+#, kde-format
+#~ msgid "Descending"
+#~ msgstr "Decrescente"
+
+#, kde-format
+#~ msgid "Use the sorting preferences globally for all the tabs and splits."
+#~ msgstr ""
+#~ "Usa le preferenze di ordinamento globalmente per tutte le schede e le "
+#~ "suddivisioni."
+
+#, kde-format
+#~ msgid "Audio"
+#~ msgstr "Audio"
+
+#, kde-format
+#~ msgid "Preferred Language"
+#~ msgstr "Lingua preferita"
+
+#, kde-format
+#~ msgid "Preferred language if available."
+#~ msgstr "Lingua preferita se disponibile."
+
+#, kde-format
+#~ msgid "Add"
+#~ msgstr "Aggiungi"
+
+#, kde-format
+#~ msgid "Remove source"
+#~ msgstr "Rimuovi fonte"
+
+#, kde-format
+#~ msgid ""
+#~ "Are you sure you want to remove the source: \n"
+#~ " %1"
+#~ msgstr ""
+#~ "Sei sicuro di voler eliminare la fonte: \n"
+#~ " %1"
+
+#, kde-format
+#~ msgid "Filter"
+#~ msgstr "Filtro"
+
+#, kde-format
+#~ msgid "There's no videos associated with the tag"
+#~ msgstr "Non ci sono video associati all'etichetta"
+
+#, kde-format
+#~ msgid "Start searching for online videos."
+#~ msgstr "Inizia cercando dei video in linea."
+
+#, kde-format
+#~ msgid "Search..."
+#~ msgstr "Cerca..."
 
 #~ msgid "Playing mode"
 #~ msgstr "Modalità di riproduzione"
@@ -427,9 +1125,6 @@ msgstr "Cerca..."
 
 #~ msgid "Switch between light and dark colorscheme"
 #~ msgstr "Passa tra gli schemi di colori chiaro e scuro"
-
-#~ msgid "Clip"
-#~ msgstr "Clip"
 
 #~ msgid "© 2019-2023 Maui Development Team"
 #~ msgstr "© 2019-2023 La squadra di sviluppo di Maui"
@@ -451,8 +1146,7 @@ msgstr "Cerca..."
 
 #~ msgid "Add new sources to manage and browse your video collection"
 #~ msgstr ""
-#~ "Aggiungi nuove fonti per gestire e per sfogliare la tua collezione di "
-#~ "video"
+#~ "Aggiungi nuove fonti per gestire e per sfogliare la tua collezione di video"
 
 #~ msgid "Accept"
 #~ msgstr "Accetta"
@@ -494,8 +1188,8 @@ msgstr "Cerca..."
 #~ "<a href='https://console.developers.google.com/apis/credentials'>Get your "
 #~ "personal key.</a>"
 #~ msgstr ""
-#~ "<a href='https://console.developers.google.com/apis/credentials'>Ottiieni "
-#~ "la tua chiave personale.</a>"
+#~ "<a href='https://console.developers.google.com/apis/credentials'>Ottiieni la"
+#~ " tua chiave personale.</a>"
 
 #~ msgid "Online"
 #~ msgstr "In linea"
@@ -517,8 +1211,8 @@ msgstr "Cerca..."
 
 #~ msgid "Display tags bar to quickly tag videos being played."
 #~ msgstr ""
-#~ "Visualizza la barra delle etichette per etichettare velocemente i video "
-#~ "in riproduzione."
+#~ "Visualizza la barra delle etichette per etichettare velocemente i video in "
+#~ "riproduzione."
 
 #~ msgid "Color Scheme"
 #~ msgstr "Schema di colori"

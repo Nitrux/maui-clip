@@ -1,0 +1,514 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the maui-clip package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: maui-clip\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/maui-clip/issues\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: src/views/ListDelegate.qml:29
+msgid "%1 %2"
+msgstr ""
+
+#: src/views/ListDelegate.qml:18
+msgid "%1 B"
+msgstr ""
+
+#: src/main.qml:1260
+msgid "+5s"
+msgstr ""
+
+#: src/main.qml:1150
+msgid "-5s"
+msgstr ""
+
+#: src/main.qml:590 src/views/BrowserLayout.qml:252
+#: src/views/collection/CollectionsView.qml:236
+#: src/views/tags/TagsGrid.qml:109
+msgid "About"
+msgstr ""
+
+#: src/views/settings/SettingsDialog.qml:128
+msgid "Add Source"
+msgstr ""
+
+#: src/views/tags/TagsGrid.qml:27
+msgid "Add a new tag to start organizing your video collection."
+msgstr ""
+
+#: src/views/collection/CollectionsView.qml:289
+msgid "Add a video source from Settings to browse collections."
+msgstr ""
+
+#: src/views/SelectionBar.qml:81
+msgid "Add to Playlist"
+msgstr ""
+
+#: src/views/settings/SettingsDialog.qml:163
+msgid ""
+"Are you sure you want to remove the source:\n"
+"%1"
+msgstr ""
+
+#: src/main.qml:548 src/views/player/MPVPlayer.qml:115
+msgid "Audio Tracks"
+msgstr ""
+
+#: src/views/settings/SettingsDialog.qml:48
+msgid ""
+"Automatically play the next queued video when the current video ends or is "
+"removed."
+msgstr ""
+
+#: src/main.cpp:121
+msgid "Browse and play your videos."
+msgstr ""
+
+#: src/main.qml:1498
+msgid "Choose something from your library to start watching."
+msgstr ""
+
+#: src/views/settings/SettingsDialog.qml:73
+msgid "Choose what happens after the current video finishes."
+msgstr ""
+
+#: src/views/player/Playlist.qml:85
+msgid "Clear playlist"
+msgstr ""
+
+#: src/main.cpp:119 src/main.qml:26
+msgid "Clip"
+msgstr ""
+
+#: src/views/settings/ShortcutsDialog.qml:217
+msgid "Close Sidebar or Exit Full Screen"
+msgstr ""
+
+#: src/models/tagsmodel.cpp:13
+msgid "Collection"
+msgstr ""
+
+#: src/views/settings/ShortcutsDialog.qml:31
+msgid "Collections"
+msgstr ""
+
+#: src/views/ItemMenu.qml:31
+msgctxt "@action:inmenu"
+msgid "Copy Path to Clipboard"
+msgstr ""
+
+#: src/views/player/Playlist.qml:216
+msgid "Could not open playlist"
+msgstr ""
+
+#: src/views/player/Playlist.qml:245
+msgid "Could not save playlist"
+msgstr ""
+
+#: src/main.qml:510
+msgid "Crop to Screen"
+msgstr ""
+
+#: src/main.qml:842 src/main.qml:986 src/views/BrowserLayout.qml:33
+#: src/views/BrowserLayout.qml:168
+#: src/views/collection/CollectionsView.qml:152 src/views/tags/TagsGrid.qml:76
+msgid "Date (Newest)"
+msgstr ""
+
+#: src/main.qml:855 src/main.qml:995 src/views/BrowserLayout.qml:34
+#: src/views/BrowserLayout.qml:181
+#: src/views/collection/CollectionsView.qml:165 src/views/tags/TagsGrid.qml:77
+msgid "Date (Oldest)"
+msgstr ""
+
+#: src/main.cpp:126 src/main.cpp:127
+msgid "Developer"
+msgstr ""
+
+#: src/models/tagsmodel.cpp:11
+msgid "Downloads"
+msgstr ""
+
+#: src/main.qml:487
+msgid "Exit Full Screen"
+msgstr ""
+
+#: src/models/tagsmodel.cpp:10
+msgid "Favorites"
+msgstr ""
+
+#: src/main.qml:298
+msgid "File Information"
+msgstr ""
+
+#: src/main.qml:500
+msgid "Fit to Screen"
+msgstr ""
+
+#: src/main.qml:487
+msgid "Full Screen"
+msgstr ""
+
+#: src/views/settings/SettingsDialog.qml:17
+#: src/views/settings/ShortcutsDialog.qml:186
+msgid "General"
+msgstr ""
+
+#: src/views/settings/ShortcutsDialog.qml:14
+msgid ""
+"Global shortcuts for opening media and switching between Clip sections."
+msgstr ""
+
+#: src/views/settings/SettingsDialog.qml:21
+msgid "Hardware Decoding"
+msgstr ""
+
+#: src/views/settings/SettingsDialog.qml:34
+msgid "Hide Player Chrome in Full Screen"
+msgstr ""
+
+#: src/views/settings/SettingsDialog.qml:35
+msgid ""
+"Hide the header and playback controls while watching videos in full screen."
+msgstr ""
+
+#: src/main.qml:679 src/views/settings/ShortcutsDialog.qml:13
+msgid "Library"
+msgstr ""
+
+#: src/main.qml:308
+msgid "Metadata"
+msgstr ""
+
+#: src/main.qml:331
+msgid "Modified"
+msgstr ""
+
+#: src/views/settings/ShortcutsDialog.qml:171
+msgid "Mute"
+msgstr ""
+
+#: src/main.qml:312
+msgid "Name"
+msgstr ""
+
+#: src/main.qml:968 src/views/tags/TagsGrid.qml:74
+msgid "Name (A-Z)"
+msgstr ""
+
+#: src/main.qml:977 src/views/tags/TagsGrid.qml:75
+msgid "Name (Z-A)"
+msgstr ""
+
+#: src/views/collection/CollectionsView.qml:288
+msgid "No Sources!"
+msgstr ""
+
+#: src/views/tags/TagsGrid.qml:26
+msgid "No Tags!"
+msgstr ""
+
+#: src/views/collection/CollectionView.qml:19
+#: src/views/collection/CollectionsView.qml:362 src/views/tags/TagsView.qml:40
+msgid "No Videos!"
+msgstr ""
+
+#: src/views/collection/CollectionsView.qml:379
+msgid "No videos."
+msgid_plural "%1 videos"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/collection/CollectionView.qml:20
+msgid "Nothing here."
+msgstr ""
+
+#: src/views/settings/SettingsDialog.qml:79
+msgid "Off"
+msgstr ""
+
+#: src/views/settings/ShortcutsDialog.qml:18
+msgid "Open Files"
+msgstr ""
+
+#: src/views/player/Playlist.qml:32
+msgid "Open playlist from file"
+msgstr ""
+
+#: src/main.qml:337
+msgid "Path"
+msgstr ""
+
+#: src/main.qml:1479
+msgid "Pause"
+msgstr ""
+
+#: src/main.qml:1371 src/main.qml:1472 src/views/SelectionBar.qml:66
+msgid "Play"
+msgstr ""
+
+#: src/views/settings/SettingsDialog.qml:60
+msgid ""
+"Play a random queued video when moving forward or backward through the "
+"playlist."
+msgstr ""
+
+#: src/views/settings/ShortcutsDialog.qml:80
+msgid "Play or Pause"
+msgstr ""
+
+#: src/views/player/Playlist.qml:100
+msgid "Play videos from your library to build a playlist."
+msgstr ""
+
+#: src/views/settings/ShortcutsDialog.qml:75
+msgid "Playback"
+msgstr ""
+
+#: src/views/player/Playlist.qml:76
+msgid "Playback mode: Normal"
+msgstr ""
+
+#: src/views/player/Playlist.qml:76
+msgid "Playback mode: Shuffle"
+msgstr ""
+
+#: src/main.qml:689 src/views/settings/ShortcutsDialog.qml:59
+msgid "Playlist"
+msgstr ""
+
+#: src/views/settings/SettingsDialog.qml:47
+msgid "Playlist Autoplay"
+msgstr ""
+
+#: src/views/player/Playlist.qml:99
+msgid "Playlist is Empty"
+msgstr ""
+
+#: src/views/player/Playlist.qml:214
+msgid "Playlist loaded"
+msgstr ""
+
+#: src/views/player/Playlist.qml:243
+msgid "Playlist saved"
+msgstr ""
+
+#: src/main.qml:1495
+msgid "Ready to Play"
+msgstr ""
+
+#: src/views/SelectionBar.qml:110 src/views/settings/SettingsDialog.qml:167
+msgid "Remove"
+msgstr ""
+
+#: src/views/ItemMenu.qml:62
+msgctxt "@action:inmenu"
+msgid "Remove"
+msgstr ""
+
+#: src/views/settings/SettingsDialog.qml:162
+msgid "Remove Source"
+msgstr ""
+
+#: src/views/player/Playlist.qml:61
+msgid "Repeat: All"
+msgstr ""
+
+#: src/views/player/Playlist.qml:64
+msgid "Repeat: Off"
+msgstr ""
+
+#: src/views/player/Playlist.qml:63
+msgid "Repeat: One"
+msgstr ""
+
+#: src/views/settings/SettingsDialog.qml:72
+msgid "Replay"
+msgstr ""
+
+#: src/views/settings/SettingsDialog.qml:81
+msgid "Replay All"
+msgstr ""
+
+#: src/views/settings/SettingsDialog.qml:80
+msgid "Replay One"
+msgstr ""
+
+#: src/views/player/Playlist.qml:41
+msgid "Save playlist to file"
+msgstr ""
+
+#: src/views/collection/CollectionsView.qml:110
+msgid "Search collections"
+msgstr ""
+
+#: src/main.qml:785
+msgid "Search library"
+msgstr ""
+
+#: src/main.qml:937
+msgid "Search tags"
+msgstr ""
+
+#: src/main.qml:785 src/main.qml:937 src/views/BrowserLayout.qml:17
+#: src/views/collection/CollectionsView.qml:110
+msgid "Search videos"
+msgstr ""
+
+#: src/views/settings/ShortcutsDialog.qml:119
+msgid "Seek Backward 10 Seconds"
+msgstr ""
+
+#: src/views/settings/ShortcutsDialog.qml:93
+msgid "Seek Backward 5 Seconds"
+msgstr ""
+
+#: src/views/settings/ShortcutsDialog.qml:132
+msgid "Seek Forward 10 Seconds"
+msgstr ""
+
+#: src/views/settings/ShortcutsDialog.qml:106
+msgid "Seek Forward 5 Seconds"
+msgstr ""
+
+#: src/views/ItemMenu.qml:15
+msgctxt "@action:inmenu"
+msgid "Select"
+msgstr ""
+
+#: src/main.qml:583 src/views/BrowserLayout.qml:245
+#: src/views/collection/CollectionsView.qml:229
+#: src/views/tags/TagsGrid.qml:102
+msgid "Settings"
+msgstr ""
+
+#: src/main.qml:576 src/views/settings/ShortcutsDialog.qml:9
+msgid "Shortcuts"
+msgstr ""
+
+#: src/views/settings/ShortcutsDialog.qml:76
+msgid "Shortcuts available while the player view has focus."
+msgstr ""
+
+#: src/views/settings/ShortcutsDialog.qml:190
+msgid "Show Shortcuts"
+msgstr ""
+
+#: src/views/settings/SettingsDialog.qml:59
+msgid "Shuffle Playback"
+msgstr ""
+
+#: src/main.qml:325
+msgid "Size"
+msgstr ""
+
+#: src/main.qml:881 src/views/BrowserLayout.qml:36
+#: src/views/BrowserLayout.qml:207
+#: src/views/collection/CollectionsView.qml:191
+msgid "Size (Largest)"
+msgstr ""
+
+#: src/main.qml:868 src/views/BrowserLayout.qml:35
+#: src/views/BrowserLayout.qml:194
+#: src/views/collection/CollectionsView.qml:178
+msgid "Size (Smallest)"
+msgstr ""
+
+#: src/views/tags/TagsGrid.qml:62
+msgid "Sort"
+msgstr ""
+
+#: src/views/settings/SettingsDialog.qml:91
+msgid "Sources"
+msgstr ""
+
+#: src/main.qml:520
+msgid "Stretch to Screen"
+msgstr ""
+
+#: src/main.qml:539 src/views/player/MPVPlayer.qml:83
+msgid "Subtitles"
+msgstr ""
+
+#: src/views/SelectionBar.qml:96
+msgid "Tag"
+msgstr ""
+
+#: src/views/ItemMenu.qml:47
+msgctxt "@action:inmenu"
+msgid "Tag"
+msgstr ""
+
+#: src/main.qml:684 src/models/tagsmodel.cpp:20 src/models/tagsmodel.cpp:58
+#: src/views/settings/ShortcutsDialog.qml:45
+msgid "Tags"
+msgstr ""
+
+#: src/views/tags/TagsView.qml:41
+msgid "There are no videos associated with this tag."
+msgstr ""
+
+#: src/views/collection/CollectionsView.qml:363
+msgid "There are no videos in this collection."
+msgstr ""
+
+#: src/main.qml:816 src/views/BrowserLayout.qml:31
+#: src/views/BrowserLayout.qml:142
+#: src/views/collection/CollectionsView.qml:126
+msgid "Title (A-Z)"
+msgstr ""
+
+#: src/main.qml:829 src/views/BrowserLayout.qml:32
+#: src/views/BrowserLayout.qml:155
+#: src/views/collection/CollectionsView.qml:139
+msgid "Title (Z-A)"
+msgstr ""
+
+#: src/views/settings/ShortcutsDialog.qml:204
+msgid "Toggle Full Screen"
+msgstr ""
+
+#: src/main.qml:469
+msgid "Toggle sidebar"
+msgstr ""
+
+#: src/main.qml:319
+msgid "Type"
+msgstr ""
+
+#: src/main.qml:894 src/views/BrowserLayout.qml:37
+#: src/views/BrowserLayout.qml:220
+#: src/views/collection/CollectionsView.qml:204
+msgid "Type (A-Z)"
+msgstr ""
+
+#: src/views/settings/SettingsDialog.qml:22
+msgid "Use hardware acceleration for playback when available."
+msgstr ""
+
+#: src/models/tagsmodel.cpp:12
+msgid "Videos"
+msgstr ""
+
+#: src/views/settings/ShortcutsDialog.qml:158
+msgid "Volume Down"
+msgstr ""
+
+#: src/views/settings/ShortcutsDialog.qml:145
+msgid "Volume Up"
+msgstr ""
+
+#: src/main.cpp:123
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr ""

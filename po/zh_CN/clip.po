@@ -1,7 +1,8 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/maui-clip/issues\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
 "PO-Revision-Date: 2024-04-22 16:06\n"
 "Last-Translator: \n"
@@ -11,404 +12,1097 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Crowdin-Project: kdeorg\n"
-"X-Crowdin-Project-ID: 269464\n"
-"X-Crowdin-Language: zh-CN\n"
 "X-Crowdin-File: /kf6-trunk/messages/maui-clip/clip.pot\n"
 "X-Crowdin-File-ID: 56948\n"
+"X-Crowdin-Language: zh-CN\n"
+"X-Crowdin-Project: kdeorg\n"
+"X-Crowdin-Project-ID: 269464\n"
+"X-Generator: TolkTolk\n"
 
-#: src/controllers/YouTube.qml:95
-#, kde-format
-msgid "Custom API Key"
-msgstr "自定义 API 密钥"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0885c2787216845fea833fe98bb592a697551fe53c60d2419201b19c7a3d641b",
+# "contextual:2793a6fa6c27ac6ee25ee26f47349738cd9d8f3daa68f8bb60db4718d894b3af"]]
+#: src/views/ListDelegate.qml:29
+msgid "%1 %2"
+msgstr "%1 %2"
 
-#: src/controllers/YouTube.qml:114
-#, kde-format
-msgid "Search results"
-msgstr "搜索结果"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7b06f36de34490f692afbbe97cd4e7fd8700fc0b43a0e441da69b44379099987",
+# "contextual:ca7c658902a852f14f8624b1179e37a9a58622e97da6e5c587a43990292eb369"]]
+#: src/views/ListDelegate.qml:18
+msgid "%1 B"
+msgstr "%1 B"
 
-#: src/controllers/YouTube.qml:209
-#, kde-format
-msgid "No Results!"
-msgstr "无结果"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2f1a1418303ae5e7ab53e055ee666e07783f1d899e5750b1c505f1965501ac94",
+# "contextual:857f099a781c25002ea80fe76564a698f8de7e3fb7d9700fa8753336e0503652"]]
+#: src/main.qml:1260
+msgid "+5s"
+msgstr "+5秒"
 
-#: src/controllers/YouTube.qml:210
-#, kde-format
-msgid "Try with another query"
-msgstr "尝试再次搜索"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f8aa32fd88492a7a6de83d4a7059f94f0608a32cb7a36e9c0ddce949f8a8e715",
+# "contextual:e39feded589e07a62c3839efbcce8913d69235960c4065bdf239f9611a30024d"]]
+#: src/main.qml:1150
+msgid "-5s"
+msgstr "-5秒"
 
-#: src/controllers/YouTube.qml:249
-#, kde-format
-msgid "Search videos..."
-msgstr "搜索视频..."
-
-#: src/main.cpp:100
-#, kde-format
-msgid "Browse and play your videos."
-msgstr "浏览并播放视频。"
-
-#: src/main.cpp:105
-#, kde-format
-msgid "Developer"
-msgstr "开发人员"
-
-#: src/main.qml:82
-#, kde-format
-msgid "Delete files?"
-msgstr "删除文件？"
-
-#: src/main.qml:83
-#, kde-format
-msgid "Are sure you want to delete %1 files"
-msgstr "您确定要删除 %1 个文件吗？"
-
-#: src/main.qml:91
-#, kde-format
-msgid "Delete"
-msgstr "删除"
-
-#: src/main.qml:104
-#, kde-format
-msgid "Cancel"
-msgstr "取消"
-
-#: src/main.qml:126 src/views/collection/CollectionView.qml:42
-#, kde-format
-msgid "Open URL"
-msgstr "打开 URL"
-
-#: src/main.qml:128
-#, kde-format
-msgid ""
-"Enter any remote location, like YouTube video URLs, or from other services "
-"supported by MPV."
-msgstr ""
-"输入一个远程位置，例如 Youtube 视频 URL，或来自其他 MPV 支持的服务的位置。"
-
-#: src/main.qml:216
-#, kde-format
-msgid "Now playing"
-msgstr "正在播放"
-
-#: src/main.qml:327 src/views/youtube/YouTubeView.qml:25
-#, kde-format
-msgid "Nothing Here!"
-msgstr "暂无内容"
-
-#: src/main.qml:328
-#, kde-format
-msgid "Open a new video from your collection or file system."
-msgstr "从您的收藏集合或文件系统中打开一个新视频。"
-
-#. i18n("Screenshots")}};
-#: src/main.qml:348 src/models/tagsmodel.cpp:14
-#: src/views/settings/SettingsDialog.qml:36
-#, kde-format
-msgid "Collection"
-msgstr "视频集合"
-
-#: src/main.qml:430
-#, kde-format
-msgid "Toggle SideBar"
-msgstr "显示/隐藏侧边栏"
-
-#: src/models/tagsmodel.cpp:10
-#, kde-format
-msgid "Favorites"
-msgstr ""
-
-#: src/models/tagsmodel.cpp:11
-#, kde-format
-msgid "Downloads"
-msgstr ""
-
-#: src/models/tagsmodel.cpp:12
-#, kde-format
-msgid "Videos"
-msgstr ""
-
-#: src/models/tagsmodel.cpp:21 src/models/tagsmodel.cpp:59
-#: src/views/ItemMenu.qml:29
-#, kde-format
-msgid "Tags"
-msgstr "标签"
-
-#: src/views/BrowserLayout.qml:69
-#, kde-format
-msgid "Search %1 video"
-msgid_plural "Search %1 videos"
-msgstr[0] "搜索 %1 条视频"
-
-#: src/views/collection/CollectionView.qml:53
-#, kde-format
-msgid "Settings"
-msgstr "设置"
-
-#: src/views/collection/CollectionView.qml:61
-#, kde-format
+#: src/main.qml:590 src/views/BrowserLayout.qml:252
+#: src/views/collection/CollectionsView.qml:236
+#: src/views/tags/TagsGrid.qml:109
 msgid "About"
 msgstr "关于"
 
-#: src/views/collection/CollectionView.qml:79
-#, kde-format
-msgid "Toggle sidebar"
-msgstr ""
-
-#: src/views/collection/CollectionView.qml:85 src/views/player/Playlist.qml:21
-#: src/views/tags/TagsView.qml:38
-#, kde-format
-msgid "No Videos!"
-msgstr "没有视频"
-
-#: src/views/collection/CollectionView.qml:86
-#, kde-format
-msgid "Add a new video source or open a file."
-msgstr "添加新的视频来源或打开文件。"
-
-#: src/views/collection/CollectionView.qml:91
-#, kde-format
-msgid "Open file"
-msgstr "打开文件"
-
-#: src/views/collection/CollectionView.qml:97
-#, kde-format
-msgid "Add sources"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1b93e0c54996e98ca35a82e33c59b5588b798e97ea9cfe8b1eac919275c7fbc9",
+# "contextual:4e8d2738ab3f698da27c052eb8483336ea3dff0b4f88f505dae0b2566b491b52"]]
+#: src/views/settings/SettingsDialog.qml:128
+msgid "Add Source"
 msgstr "添加来源"
 
-#: src/views/collection/PlacesSidebar.qml:60
-#, kde-format
-msgid "Tags!"
-msgstr ""
-
-#: src/views/collection/PlacesSidebar.qml:61
-#, kde-format
-msgid "Your tags will be listed here"
-msgstr ""
-
-#: src/views/ItemMenu.qml:22
-#, kde-format
-msgid "UnFav it"
-msgstr "取消收藏"
-
-#: src/views/ItemMenu.qml:36
-#, kde-format
-msgid "Info"
-msgstr "信息"
-
-#: src/views/ItemMenu.qml:47 src/views/SelectionBar.qml:70
-#, kde-format
-msgid "Share"
-msgstr "分享"
-
-#: src/views/ItemMenu.qml:58 src/views/SelectionBar.qml:45
-#, kde-format
-msgid "Queue"
-msgstr "加入播放队列"
-
-#: src/views/ItemMenu.qml:70
-#, kde-format
-msgid "Select"
-msgstr "选择"
-
-#: src/views/ItemMenu.qml:84
-#, kde-format
-msgid "Show in folder"
-msgstr "打开所在文件夹"
-
-#: src/views/ItemMenu.qml:97 src/views/SelectionBar.qml:87
-#, kde-format
-msgid "Remove"
-msgstr "移除"
-
-#: src/views/ItemMenu.qml:109
-#, kde-format
-msgid "Delete file?"
-msgstr "删除文件？"
-
-#: src/views/ItemMenu.qml:111
-#, kde-format
-msgid ""
-"Are sure you want to delete \n"
-"%1"
-msgstr ""
-"您确定要删除 \n"
-"%1 吗？"
-
-#: src/views/player/MPVPlayer.qml:28
-#, kde-format
-msgid "Subtitles"
-msgstr "字幕"
-
-#: src/views/player/MPVPlayer.qml:46
-#, kde-format
-msgid "Audio Tracks"
-msgstr "音轨"
-
-#: src/views/player/Playlist.qml:22
-#, kde-format
-msgid "Add videos to the playlist."
-msgstr "添加视频到播放列表。"
-
-#: src/views/SelectionBar.qml:34
-#, kde-format
-msgid "Play"
-msgstr "播放"
-
-#: src/views/SelectionBar.qml:56
-#, kde-format
-msgid "Un/Fav"
-msgstr "收藏/取消收藏"
-
-#: src/views/SelectionBar.qml:63
-#, kde-format
-msgid "Tag"
-msgstr "标签"
-
-#: src/views/SelectionBar.qml:80
-#, kde-format
-msgid "Export"
-msgstr "导出"
-
-#: src/views/settings/SettingsDialog.qml:17
-#, kde-format
-msgid "General"
-msgstr "常规"
-
-#: src/views/settings/SettingsDialog.qml:22
-#, kde-format
-msgid "Volume Step"
-msgstr "音量调整步长"
-
-#: src/views/settings/SettingsDialog.qml:41
-#, kde-format
-msgid "Sorting by"
-msgstr "排序依据"
-
-#: src/views/settings/SettingsDialog.qml:42
-#, kde-format
-msgid "Change the sorting key."
-msgstr "选择排序依据的条件。"
-
-#: src/views/settings/SettingsDialog.qml:52
-#, kde-format
-msgid "Title"
-msgstr "标题"
-
-#: src/views/settings/SettingsDialog.qml:59
-#, kde-format
-msgid "Date"
-msgstr "日期"
-
-#: src/views/settings/SettingsDialog.qml:66
-#, kde-format
-msgid "Size"
-msgstr "大小"
-
-#: src/views/settings/SettingsDialog.qml:73
-#, kde-format
-msgid "Type"
-msgstr "类型"
-
-#: src/views/settings/SettingsDialog.qml:82
-#, kde-format
-msgid "Sort order"
-msgstr "排序顺序"
-
-#: src/views/settings/SettingsDialog.qml:83
-#, kde-format
-msgid "Change the sorting order."
-msgstr "选择排序顺序。"
-
-#: src/views/settings/SettingsDialog.qml:93
-#, kde-format
-msgid "Ascending"
-msgstr "升序"
-
-#: src/views/settings/SettingsDialog.qml:101
-#, kde-format
-msgid "Descending"
-msgstr "降序"
-
-#: src/views/settings/SettingsDialog.qml:112
-#, kde-format
-msgid "Playback"
-msgstr "播放"
-
-#: src/views/settings/SettingsDialog.qml:117
-#, kde-format
-msgid "Hardware Decoding"
-msgstr "硬件解码"
-
-#: src/views/settings/SettingsDialog.qml:118
-#, kde-format
-msgid "Use the sorting preferences globally for all the tabs and splits."
-msgstr "将排序选项全局应用到所有标签页和拆分窗格。"
-
-#: src/views/settings/SettingsDialog.qml:131
-#, kde-format
-msgid "Audio"
-msgstr "音频"
-
-#: src/views/settings/SettingsDialog.qml:137
-#, kde-format
-msgid "Preferred Language"
-msgstr "首选语言"
-
-#: src/views/settings/SettingsDialog.qml:138
-#, kde-format
-msgid "Preferred language if available."
-msgstr "首选语言 (如果可用)。"
-
-#: src/views/settings/SettingsDialog.qml:242
-#, kde-format
-msgid "Sources"
-msgstr "视频来源"
-
-#: src/views/settings/SettingsDialog.qml:280
-#, kde-format
-msgid "Add"
-msgstr "添加"
-
-#: src/views/settings/SettingsDialog.qml:301
-#, kde-format
-msgid "Remove source"
-msgstr "移除来源"
-
-#: src/views/settings/SettingsDialog.qml:302
-#, kde-format
-msgid ""
-"Are you sure you want to remove the source: \n"
-" %1"
-msgstr ""
-"您确定要删除此来源吗： \n"
-" %1"
-
-#: src/views/tags/TagsGrid.qml:21
-#, kde-format
-msgid "No Tags!"
-msgstr "没有标签"
-
-#: src/views/tags/TagsGrid.qml:22
-#, kde-format
+#: src/views/tags/TagsGrid.qml:27
 msgid "Add a new tag to start organizing your video collection."
 msgstr "添加一个新标签，开始组织您的视频集合。"
 
-#: src/views/tags/TagsGrid.qml:35
-#, kde-format
-msgid "Filter"
-msgstr "过滤"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5f0a43e1c03582c015cb95f1449871a975e20d5dbe27e3bebffd88f8a4116227",
+# "contextual:2ef41bce0fcbc8c852cbdd624182c9e632245286b582ff0a527c632aa04273d8"]]
+#: src/views/collection/CollectionsView.qml:289
+msgid "Add a video source from Settings to browse collections."
+msgstr "从设置中添加视频源以浏览收藏集。"
 
-#: src/views/tags/TagsView.qml:39
-#, kde-format
-msgid "There's no videos associated with the tag"
-msgstr "该标签没有关联视频"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["21c50d7f6250ce445702cca68f10305581a1f14fd9c2b41a901ae9306bfa3b7c",
+# "contextual:bd6bf49163d83e3f917c016a128e31e25fcd5e6096bf936979d01bcb63e9f131"]]
+#: src/views/SelectionBar.qml:81
+msgid "Add to Playlist"
+msgstr "添加到播放列表"
 
-#: src/views/youtube/YouTubeView.qml:26
-#, kde-format
-msgid "Start searching for online videos."
-msgstr "开始搜索在线视频。"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["85a423b64058269b1eda8df860096ca7dbe5bfb98b4bb47745c278e65866a7eb",
+# "contextual:53003f0d40906aa0ebbd1e4eb8445df0b61e1bbdfd24f49c2a4c242148cd6e9c"]]
+#: src/views/settings/SettingsDialog.qml:163
+msgid ""
+"Are you sure you want to remove the source:\n"
+"%1"
+msgstr ""
+"您确定要删除源文件吗?\n"
+"%1"
 
-#: src/views/youtube/YouTubeView.qml:44
+#: src/main.qml:548 src/views/player/MPVPlayer.qml:115
+msgid "Audio Tracks"
+msgstr "音轨"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ffb28240eb8ed2f73fef829a5c3ceb6cedb9cab2f19a2d7cbc0dda179f0450ef",
+# "contextual:13d2abf5d3b889ba67a6f3e0db5b6b03fd5c4356f8cb9259c7d54cec42f48882"]]
+#: src/views/settings/SettingsDialog.qml:48
+msgid ""
+"Automatically play the next queued video when the current video ends or is "
+"removed."
+msgstr "当前视频结束或被删除后，会自动播放下一个排队的视频。"
+
+#: src/main.cpp:121
+msgid "Browse and play your videos."
+msgstr "浏览并播放视频。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["63bcddca9acf1c5f59143baf41de8efd159fd42edcfac661001053ee2c88f28a",
+# "contextual:7cb27671c15d012ebfba77f3187239af385448253f2e3d9e2ec7edf564f9b457"]]
+#: src/main.qml:1498
+msgid "Choose something from your library to start watching."
+msgstr "从您的库中选择内容开始观看。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6351a4acba83665af1a91d158e263695ddaa4034102c641d592ce2b8d8e9142c",
+# "contextual:e07b01ed94e63c1d963dad9ab3062ba757e439d57967277847769e51479494c2"]]
+#: src/views/settings/SettingsDialog.qml:73
+msgid "Choose what happens after the current video finishes."
+msgstr "选择当前视频结束后要执行的操作。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4abff499036621e3114bf1b3927e4eed12a8b432bab3986f9c1fcf532ddd6a55",
+# "contextual:972ce1af10a1803e7892916ab454dbb1a2d5253171de4abccdee92e24bab432d"]]
+#: src/views/player/Playlist.qml:85
+msgid "Clear playlist"
+msgstr "清除播放列表"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["82337888d76466b26eeef984735aa945a1ab2ac99c46c87e994189c940c0b95e",
+# "contextual:44974bc7d82c76a3ff96cad6edab3d9b4e0221ac374bf8072cfcca2694b7c526"]]
+#: src/main.cpp:119 src/main.qml:26
+msgid "Clip"
+msgstr "Clip"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2939ae3f57d20412ce49aa9264ee95c28c11613d79ef2f249eb1553f499377c7",
+# "contextual:c17f7ef500be40a13618d7ba8e491d53b9df1ea73adbc0f5e7d4c92315221e19"]]
+#: src/views/settings/ShortcutsDialog.qml:217
+msgid "Close Sidebar or Exit Full Screen"
+msgstr "关闭侧边栏或退出全屏"
+
+#: src/models/tagsmodel.cpp:13
+msgid "Collection"
+msgstr "视频集合"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b12ae7de0b2bcf00c59a3674fd9061a5c42216a6062071c12bcdd2ccc1efff63",
+# "contextual:9316a38e14c8e40ffb3c8a3ad2f400731c245048a3563bd58f84fc7c73e7b44d"]]
+#: src/views/settings/ShortcutsDialog.qml:31
+msgid "Collections"
+msgstr "收藏集"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a643202192e69d38698040b77ae07f1e949a32af8ee831b6a7f5d97375100179",
+# "contextual:e970215cf0d9aa121ecfb2dd307d0f71e67ed0d141b65de16f8f7c1a1c80bee9"]]
+#: src/views/ItemMenu.qml:31
+msgctxt "@action:inmenu"
+msgid "Copy Path to Clipboard"
+msgstr "复制路径到剪贴板"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c97052faaa7707362e42082ddfbde0586e5aba7355ff2c89d4ea0513a2671b5e",
+# "contextual:a4e94141d653bf28201e29ed822680f881d424de86223c8aca6a5f8692240bdf"]]
+#: src/views/player/Playlist.qml:216
+msgid "Could not open playlist"
+msgstr "无法打开播放列表"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a6b04c8eb19a915fe239feb2e1c969f4b95b2a98a3eacd27a61b9a12741d8a35",
+# "contextual:6e9a96c7877ff52925e86a94211bd6d17788ec872b970a5558aeb4104511e74a"]]
+#: src/views/player/Playlist.qml:245
+msgid "Could not save playlist"
+msgstr "无法保存播放列表"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1dfef532cc2e7dfd9b57ffac602a4ef610ec45659e878d926603c05d2e3adb54",
+# "contextual:2de9b6c68ba3ebf0eef19e2d255b6a3cff4f811f8ce74c1ebbf9aee15d73735b"]]
+#: src/main.qml:510
+msgid "Crop to Screen"
+msgstr "裁剪到屏幕尺寸"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c62e19ecd7e76cbfdcb515dc4407f65c8f74ccca9368611050321139ca846422",
+# "contextual:eec40297d57d60f199828a6ce7eae7983514fef49e860d49847ff21e35a15e8c"]]
+#: src/main.qml:842 src/main.qml:986 src/views/BrowserLayout.qml:33
+#: src/views/BrowserLayout.qml:168
+#: src/views/collection/CollectionsView.qml:152 src/views/tags/TagsGrid.qml:76
+msgid "Date (Newest)"
+msgstr "最新日期"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["74c6437ece41639e7bd79c3e1b7b795f8157b7b683bab1ef8c1802aac0f8171f",
+# "contextual:7586e7d933904daa07e060a562be0521f3214890bae7b42b4512a575729b28fd"]]
+#: src/main.qml:855 src/main.qml:995 src/views/BrowserLayout.qml:34
+#: src/views/BrowserLayout.qml:181
+#: src/views/collection/CollectionsView.qml:165 src/views/tags/TagsGrid.qml:77
+msgid "Date (Oldest)"
+msgstr "最旧日期"
+
+#: src/main.cpp:126 src/main.cpp:127
+msgid "Developer"
+msgstr "开发人员"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4673a2306165612576462979eee34149329ab42aad9b580e726a1fae1ce7ab64",
+# "contextual:c1da5ce287f5b854b9d4b6a4fdc12b52d78100f7851799b85b7792feeee71471"]]
+#: src/models/tagsmodel.cpp:11
+msgid "Downloads"
+msgstr "下载"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0f1505b6ad3fafe48456efa68ff7d6ea746fc140ed10ac822b016ea9247d3f82",
+# "contextual:570bd02776f6c8be6afd66fa3d87bb22748a06dac2556b9199c5461b87409414"]]
+#: src/main.qml:487
+msgid "Exit Full Screen"
+msgstr "退出全屏"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["60a53514eb9228a2cee1e6914eb36819fd13716e5df64eb5e9dd1868ebda5a0b",
+# "contextual:c0e87a4c60d5e8af0a9d767e2268e1fc615dc1ebc651fba051d9db5d64ac1d86"]]
+#: src/models/tagsmodel.cpp:10
+msgid "Favorites"
+msgstr "收藏"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["800e19b42961b71b8a8cc954971f5b3422e42cfdc47f4a7168a512370dbaabb5",
+# "contextual:fb57a5cc13d2bae60bd2ef69b7fb01534e4fc382d02d4b4668f4ae099441e041"]]
+#: src/main.qml:298
+msgid "File Information"
+msgstr "文件信息"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["faae893f13f5675b566e5de5d104412b81d797cc579c2c36670830dca188ad4c",
+# "contextual:9a188a06ad5e82eab8eaf43945b5652eb40ade52ca9a7925c6ec4ed6fb8ec4ca"]]
+#: src/main.qml:500
+msgid "Fit to Screen"
+msgstr "适应屏幕"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["22ea3f47fee80536c2f2450d15fa024684fd4604400a6a667ccb159d50a31867",
+# "contextual:570bd02776f6c8be6afd66fa3d87bb22748a06dac2556b9199c5461b87409414"]]
+#: src/main.qml:487
+msgid "Full Screen"
+msgstr "全屏"
+
+#: src/views/settings/SettingsDialog.qml:17
+#: src/views/settings/ShortcutsDialog.qml:186
+msgid "General"
+msgstr "常规"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["122488f5a9d7ce982f9f3ea8d87d18874a8c868c5e4dff18a61c576c29bcf96f",
+# "contextual:448c7240108fca521118f1f912632505bdda40c6a9f2ecf070e24153399800d8"]]
+#: src/views/settings/ShortcutsDialog.qml:14
+msgid ""
+"Global shortcuts for opening media and switching between Clip sections."
+msgstr "用于打开媒体文件和在剪辑片段之间切换的全局快捷键"
+
+#: src/views/settings/SettingsDialog.qml:21
+msgid "Hardware Decoding"
+msgstr "硬件解码"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["79a34cfbe6fc30aa85fec8bb395bcf4ff55701ce90eef44557055be537a8aae9",
+# "contextual:18058f127473af0c6dbf36b6e7bd34e0678953dc4b8b9908d719ea1dff7b70d6"]]
+#: src/views/settings/SettingsDialog.qml:34
+msgid "Hide Player Chrome in Full Screen"
+msgstr "在全屏观看视频时，隐藏播放器边框和控件。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cc9549e10fd5601dab20513de31edba4b46eb9a0a46e9c470bf12f503f266eee",
+# "contextual:b5587a5dd20b895a9e52032f293c7a468db8e98dfbbb329f36653c13bace71d5"]]
+#: src/views/settings/SettingsDialog.qml:35
+msgid ""
+"Hide the header and playback controls while watching videos in full screen."
+msgstr "在播放列表中前后切换时，会随机播放一个排队的视频。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2c36f5c717fd566c1835510cc54216f2711c65bd3a9f6b361ad594066a7e7ee9",
+# "contextual:8d22d186788e3ac891052c79eff382fe5fecc6bc17578b4260fb71bf3211498a"]]
+#: src/main.qml:679 src/views/settings/ShortcutsDialog.qml:13
+msgid "Library"
+msgstr "库"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["aeae1c799c943ce9f4f7a0dab148170ff513e8451433d99dbdeabaf4a0ff414c",
+# "contextual:56145d311e67a99d6662a04ac6faf7125f687318394e08cf1edd54f983121b5e"]]
+#: src/main.qml:308
+msgid "Metadata"
+msgstr "元数据"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["257bbcc44c839db4332d052bb9971a4d5ee6b89ed8c3bdee8f08af694cb52289",
+# "contextual:dd68b4ddb0dbb57faf91e0f7b201bcadbab50361a7b3e8de5b1ab4e33c70942a"]]
+#: src/main.qml:331
+msgid "Modified"
+msgstr "修改时间"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7db2e189ecb010659eee6465bfc85b439c131650bdbf9b7e5b38405453581f16",
+# "contextual:8a1e86587bd028a69aaa6a16c5041b99b2215b7c84b10271eecfa727853d37c1"]]
+#: src/views/settings/ShortcutsDialog.qml:171
+msgid "Mute"
+msgstr "静音"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d44e9b3d3b31d37b4f0cd94f7861383519f9ec0cf59b953596627a3e7706bfbc",
+# "contextual:c30aedfcbe20bd312c3a7cbf4fd24b23c359a5dab4b8e2181ff02a937af1cebd"]]
+#: src/main.qml:312
+msgid "Name"
+msgstr "名称"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b3cc070bdbc15da5b9f9ba81e74db4da0d431508a78c61714d77737857a4c644",
+# "contextual:d075631a85385a4cf92b21c24adf3adec641854df5b917360079870c96527109"]]
+#: src/main.qml:968 src/views/tags/TagsGrid.qml:74
+msgid "Name (A-Z)"
+msgstr "名称（A-Z）"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fb0ee730693486f18e7f8931cfaa549ace27838636347a91a404c4f32f06cde7",
+# "contextual:5a3e38a2704cb0a5b105f493caa04b96099edce73703f725c031e427104698e2"]]
+#: src/main.qml:977 src/views/tags/TagsGrid.qml:75
+msgid "Name (Z-A)"
+msgstr "名称（Z-A）"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d8cca65a7935056bd3028c9a51e032bbc8ffabc238375ff7845d19dc7de4d5a1",
+# "contextual:30f58c071c1019739d29234539a0f0d042db69e20e117144f8fdc4af3f7eec52"]]
+#: src/views/collection/CollectionsView.qml:288
+msgid "No Sources!"
+msgstr "没有视频来源！"
+
+#: src/views/tags/TagsGrid.qml:26
+msgid "No Tags!"
+msgstr "没有标签"
+
+#: src/views/collection/CollectionView.qml:19
+#: src/views/collection/CollectionsView.qml:362 src/views/tags/TagsView.qml:40
+msgid "No Videos!"
+msgstr "没有视频"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a76b6b9f402bdc23da67bf7f119cdbad329bf8a681ba264834ad92d66851a185",
+# "contextual:cb92424cc295c181f8ac971f12510932d4502819b2ca24fc8cdf2be140431a3e"]]
+#: src/views/collection/CollectionsView.qml:379
+msgid "No videos."
+msgid_plural "%1 videos"
+msgstr[0] "搜索收藏集。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6e9bd870bcd2f54d95864f84cbec54a0d53345b6ed628ca5e8880f91130a5853",
+# "contextual:08d142002e65f4b7efbb67c57c9c6cbee93add536e5217e6c7e5d532ad10fbbc"]]
+#: src/views/collection/CollectionView.qml:20
+msgid "Nothing here."
+msgstr "这里什么也没有。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3fd47edce45b3603d4192f61dbf3e51162589b0951042a18d244132ac92e7bb7",
+# "contextual:7767662be4e4045815bb94e9d3cabd00f330e2942ef5d227cefe2713dd8544af"]]
+#: src/views/settings/SettingsDialog.qml:79
+msgid "Off"
+msgstr "关闭"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4c8a4e3da39e5c2a4d810136f23b925375a52b420e67cdbb81776a375a6f29ca",
+# "contextual:dceaf67ed3d0826ce245a203b53818b5267aee0069709a1604a1138ca7725512"]]
+#: src/views/settings/ShortcutsDialog.qml:18
+msgid "Open Files"
+msgstr "打开文件"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5afe8780bbbf2a606c63c5d39a32bf3e63cb5408ef1865eee1f8947ec7074d8e",
+# "contextual:b5d7ee1545619c1af8423cf8e0cd41d02fd6e31e9630ae13fe218fa6b07dbdb7"]]
+#: src/views/player/Playlist.qml:32
+msgid "Open playlist from file"
+msgstr "从文件中打开播放列表"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["77e1ea5c5688eea4ebe3c16f8f0b7b7d7089c0fda949362eccdac2a59dcc71ac",
+# "contextual:1c4ef63c87c3e0642b30109b95c5ce2b11728b07c4092ddd9a148988b06d1509"]]
+#: src/main.qml:337
+msgid "Path"
+msgstr "路径"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8d12fc0d4eb26021d93db693a076e474b8fc6e01f8808666744816c8ba72b746",
+# "contextual:781b8b40fe62b4ca6f0262c0af019bdeeff0a683a60f2612d3b75885b4353e12"]]
+#: src/main.qml:1479
+msgid "Pause"
+msgstr "暂停"
+
+#: src/main.qml:1371 src/main.qml:1472 src/views/SelectionBar.qml:66
+msgid "Play"
+msgstr "播放"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cc9549e10fd5601dab20513de31edba4b46eb9a0a46e9c470bf12f503f266eee",
+# "contextual:81c1cf755ab1e651d8e72919ac8c52d711cb54a466d94c5d51e80f332e4e70d5"]]
+#: src/views/settings/SettingsDialog.qml:60
+msgid ""
+"Play a random queued video when moving forward or backward through the "
+"playlist."
+msgstr "在播放列表中前后切换时，会随机播放一个排队的视频。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["51d7421e0de2ba7c95cb99fbb482803c1590ce678dda5f1775c578246a7f47f5",
+# "contextual:112ff56f04354bb5816780d02bbe4f40141711539db322e3076846a83f1e6107"]]
+#: src/views/settings/ShortcutsDialog.qml:80
+msgid "Play or Pause"
+msgstr "播放或暂停"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["13392e06a878788dfe5797b7e04d6e2b39ca9ba5e365245e04f0d12895364ea1",
+# "contextual:eaf9a094413cb4ac2efb7468b5a2980b47340c0de65b66eaf4e76c9393a004f5"]]
+#: src/views/player/Playlist.qml:100
+msgid "Play videos from your library to build a playlist."
+msgstr "从您的库中播放视频来创建播放列表。"
+
+#: src/views/settings/ShortcutsDialog.qml:75
+msgid "Playback"
+msgstr "播放"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["89094e1cc3d85287a8281410fd9a4acefa7746a22371b836e39f325af47d85a2",
+# "contextual:c6edeacbc40397a5fe82de74dd10ec875ef1771959e56c3c5d71740d50a4cb51"]]
+#: src/views/player/Playlist.qml:76
+msgid "Playback mode: Normal"
+msgstr "正常播放模式"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ce5614f73ad50e24147ef08df3140eac04631ae90113e44aa0c8f7721ff6e86f",
+# "contextual:c6edeacbc40397a5fe82de74dd10ec875ef1771959e56c3c5d71740d50a4cb51"]]
+#: src/views/player/Playlist.qml:76
+msgid "Playback mode: Shuffle"
+msgstr "随机播放模式"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2a0faab91dcf4d3bf95e505b78f0d92056e0906050661cf94e16330790219574",
+# "contextual:7aa67f5b55be27f0c8c5e05ad6c7d188fa0f7ea59e1a39854ed92484d7a05319"]]
+#: src/main.qml:689 src/views/settings/ShortcutsDialog.qml:59
+msgid "Playlist"
+msgstr "播放列表"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["60f7ae25032fcef82e964e2bd5f2ea5bb133cd048373b091ae77149093705148",
+# "contextual:23547ce57df0cda5e890050352218f0001653c1664e01180c264ecd1dbf80679"]]
+#: src/views/settings/SettingsDialog.qml:47
+msgid "Playlist Autoplay"
+msgstr "自动播放播放列表"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e55835b2425839d8a466062ca51c56d0dd47704093443dff2e876186e261bc2f",
+# "contextual:86422edfffd7be9073cf490fb185504a051f65dc91b94acb845e4eb48ece1af2"]]
+#: src/views/player/Playlist.qml:99
+msgid "Playlist is Empty"
+msgstr "播放列表为空"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["84ef5f3bb198f4b234abeea6a51b1eef765b16d5f5f33606f0b7042e9297ffc9",
+# "contextual:388199d74c816266396fa4b92cf95ff78000e151e39d09f9d44f31d6a6e91703"]]
+#: src/views/player/Playlist.qml:214
+msgid "Playlist loaded"
+msgstr "播放列表已加载"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["86bdef657413c0418d8d62090138fba6fba5c22a729d0fe24e0c87e388fc56dc",
+# "contextual:5043ec0219c3bd7cbd25d855f8fc79b842dd982c6614b4f1843182b2a3b3323b"]]
+#: src/views/player/Playlist.qml:243
+msgid "Playlist saved"
+msgstr "播放列表已保存"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["661ffb8a32b4d0676c93f51839fa08ee95e3731f52346f1e80e3e41c37aee0eb",
+# "contextual:36c72c16b1fa20ea4bfe37d95a5bc701631ff4cf4b7dc29facfea1eb893c3f8a"]]
+#: src/main.qml:1495
+msgid "Ready to Play"
+msgstr "准备播放"
+
+#: src/views/SelectionBar.qml:110 src/views/settings/SettingsDialog.qml:167
+msgid "Remove"
+msgstr "移除"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2f9daa828907b93ff8a00d41a16828e0c6388bf3a95dadf816c8ee9c3bdac37d",
+# "contextual:45265b2bcddf13a28c60caedcbefb10d9d00c7e3a2912a7f3b02e5adc4a5819c"]]
+#: src/views/ItemMenu.qml:62
+msgctxt "@action:inmenu"
+msgid "Remove"
+msgstr "删除"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["410ce5f9d8e27dea24f60d2f6709e7863a83baf74149382e0d977a3f12e51513",
+# "contextual:7106ff78ca4952440a957157948cd6cddcb6a1ae180c0c9abcb14a09bc0bf25d"]]
+#: src/views/settings/SettingsDialog.qml:162
+msgid "Remove Source"
+msgstr "删除来源"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["78d9e6873ee98c6c81edb450f5e3767df1f75f8ecb6344bd6a0b35e0686e682b",
+# "contextual:1d00b4800fcd3cbd11647b02dd7eba4faa1e1da644dfb83b6883304e79ab1722"]]
+#: src/views/player/Playlist.qml:61
+msgid "Repeat: All"
+msgstr "重复播放：全部"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f56f770a5b07a89e6c861b7b3bcd4acaadb1bbf520b4a647ebd3e1acb18061e7",
+# "contextual:c301787c2933516fbf8563a710e88e4b611c94cfbba2046fa78c29ddcdb5fb59"]]
+#: src/views/player/Playlist.qml:64
+msgid "Repeat: Off"
+msgstr "重复播放：关闭"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ebd33af9887cc1ffd2e5b69601826fb25afe974ee3cb3a4f437f7dc9b9f08035",
+# "contextual:572d84e812dad23636cba17e809449321ccf450fd39ab325426cf2127cf6f00e"]]
+#: src/views/player/Playlist.qml:63
+msgid "Repeat: One"
+msgstr "重复播放：一次"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dc4db96376ef9185596ea8cd0ff8596ac5e3c3a6b336f26a0549c36df9112abd",
+# "contextual:da9b7df3e51f644faef855d808aaa74ce22cbcb6cd00d94915d345758230cb4b"]]
+#: src/views/settings/SettingsDialog.qml:72
+msgid "Replay"
+msgstr "重新播放"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d2a314fb376653b2a640f4168bcdfd01a191dae8786ddece2d31b0c4fcf6782f",
+# "contextual:9aeb923ec980221ebd8b09fd179122cd345c9d611b6a029ac52af2069ba05ac8"]]
+#: src/views/settings/SettingsDialog.qml:81
+msgid "Replay All"
+msgstr "全部重新播放"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5f3d3b7521c6b78c8e74345f2820ca517fb5475da5338dd2ec792af3457be05c",
+# "contextual:b9ef11da1e94db894e953d3cb4a5f657ec8614f8014188649e3d2316f1e5d051"]]
+#: src/views/settings/SettingsDialog.qml:80
+msgid "Replay One"
+msgstr "重新播放一个"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ce8281a85194ea22c2e3e73270a722c29c7b476710d6b21e7df8ba7d12b7538e",
+# "contextual:f189bdfaf42a7f319d9e14588c4234c42d9d3392d4aa488d7eab3949d455b809"]]
+#: src/views/player/Playlist.qml:41
+msgid "Save playlist to file"
+msgstr "将播放列表保存到文件"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["21b8a4aea93bb0f8de90bc616ee56b240a9b05eea7ddb490e035bbba551d2844",
+# "contextual:c76a7f5d7d4065ea22d411182c11556a0ffaafcafafe7b26140966b658d7eab5"]]
+#: src/views/collection/CollectionsView.qml:110
+msgid "Search collections"
+msgstr "这个收藏集中没有视频。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["643800bbfd3a4771cce51f32fecfcf73123bfca01df2fee5990fd1f1df9762e5",
+# "contextual:f99133f07666526bf6df2e8e030d231eafa8adfaa3b90cc4ac50f126039b489d"]]
+#: src/main.qml:785
+msgid "Search library"
+msgstr "搜索库"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a03f30e8d07385a282613c15405696b3d3016904a3e6e78fcf2a3c93b2c5cc5d",
+# "contextual:b1dc7b21686448c16fa0f9c248ad4329cfb4c7d8a4b9e6436e208f46e0d60287"]]
+#: src/main.qml:937
+msgid "Search tags"
+msgstr "搜索标签"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ba533544107beb6077f6e5aafdb6a07d7822ae500a050516c0c2a1c1af32d58a",
+# "contextual:628999308cf14674b87f6bff9542e24f8c8e61472cc5be07bd86c393f83746c4"]]
+#: src/main.qml:785 src/main.qml:937 src/views/BrowserLayout.qml:17
+#: src/views/collection/CollectionsView.qml:110
+msgid "Search videos"
+msgstr "搜索视频"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a5eb1120174b53c507f60c48d4b0e7df50e31008024c78e3622a2763d1ac5eed",
+# "contextual:144496febdd1da6e287c20b3c60c698dcd22c4a05cf2fea6f68fa2cfa6c5702d"]]
+#: src/views/settings/ShortcutsDialog.qml:119
+msgid "Seek Backward 10 Seconds"
+msgstr "向后搜索10秒"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["886ca4c62fd70fe49396ba2f6c5bdf25a210bf33d66235ff2c1925132e4bd2fa",
+# "contextual:8bbc46a8ae8369e19b74829152d9a9c0f495ddecaa61e90165fbdda4bd0d02c0"]]
+#: src/views/settings/ShortcutsDialog.qml:93
+msgid "Seek Backward 5 Seconds"
+msgstr "向后搜索5秒"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7b5d6c7b0b57a21ce7577268c60380c53f36f88b9262db23d23b82c7b4dde86d",
+# "contextual:03f5a6f02c02082ea7fbb0bcd1bae0216f2a67a2e51ff39ebb65eb13f74b7caf"]]
+#: src/views/settings/ShortcutsDialog.qml:132
+msgid "Seek Forward 10 Seconds"
+msgstr "向前搜索10秒"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["606ab9d37cdfe7290fde3a137940e39e7ca12e1a04ffd1065db5b0486cb5dc0c",
+# "contextual:803d5085a52c8e95d6b9614eaed0842826e6c2591fce3a368a15d485fe22dda3"]]
+#: src/views/settings/ShortcutsDialog.qml:106
+msgid "Seek Forward 5 Seconds"
+msgstr "向前搜索5秒"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c11330b85234f9c0ad4090462673fec35602b2917cdcfcb192cba692c5fe8d64",
+# "contextual:731da6a091aa755bbaadbfd821034efed6078b053e471b942254ccba21218874"]]
+#: src/views/ItemMenu.qml:15
+msgctxt "@action:inmenu"
+msgid "Select"
+msgstr "选择"
+
+#: src/main.qml:583 src/views/BrowserLayout.qml:245
+#: src/views/collection/CollectionsView.qml:229
+#: src/views/tags/TagsGrid.qml:102
+msgid "Settings"
+msgstr "设置"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6ab335864461b29576c0b4e9a9f82c34b309b020bdcc58d4e916150889d5d1ea",
+# "contextual:7736e6f550493a2960f32ceea3527867dc1f3de889214a6be699baef32ac7ed2"]]
+#: src/main.qml:576 src/views/settings/ShortcutsDialog.qml:9
+msgid "Shortcuts"
+msgstr "快捷方式"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bf6b0a04b650ff8bec98c58e36d089e01f1a886694d984cb4efb9314fd8e3ce9",
+# "contextual:0e30f60f62bcc4dfd70b4f5ed6855c306a1f587130dfd081c537e7e728d761e4"]]
+#: src/views/settings/ShortcutsDialog.qml:76
+msgid "Shortcuts available while the player view has focus."
+msgstr "当播放器视图处于焦点时，快捷键可用"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["657c9782890626af473f2b66a44cc08df46ec29998bf0a8ac250d34988d8bc6b",
+# "contextual:0c7660c93caffa3b160e718e07e0c44ea23aa1b43552a9d34327df6c2b35a053"]]
+#: src/views/settings/ShortcutsDialog.qml:190
+msgid "Show Shortcuts"
+msgstr "显示快捷键"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f34b7ce61098e5398f7cefcd9fbfc760e14951dc9b08ca67a6989bfb2074dc9c",
+# "contextual:e5a3c29708ce549ab2d622bc78139aab9480894477566142f9c045bd24bd756b"]]
+#: src/views/settings/SettingsDialog.qml:59
+msgid "Shuffle Playback"
+msgstr "随机播放"
+
+#: src/main.qml:325
+msgid "Size"
+msgstr "大小"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f7114e31a0dee31215a42670c7aed2f139fcddcec03012b9c1e9ad2680c4a7c0",
+# "contextual:401a20cc034c1355f9d94eb84933b59f117b9caaeee2812b421cef47bc7d44c4"]]
+#: src/main.qml:881 src/views/BrowserLayout.qml:36
+#: src/views/BrowserLayout.qml:207
+#: src/views/collection/CollectionsView.qml:191
+msgid "Size (Largest)"
+msgstr "最大尺寸"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5c7cd5d43c5f4f838dbeae899d2dff61df29643b0d88b18bc24969609aa5d834",
+# "contextual:ed06ab7bed071f9ece35811eefb7e082d7ba1340d72332c00529b140d85c9441"]]
+#: src/main.qml:868 src/views/BrowserLayout.qml:35
+#: src/views/BrowserLayout.qml:194
+#: src/views/collection/CollectionsView.qml:178
+msgid "Size (Smallest)"
+msgstr "最小尺寸"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a96c9a854190874dc5d97322bb9a1a2275997a594fca13b7f47ae6a90fdcfa7c",
+# "contextual:5ed21d32f4dd6da34e18cf1dba771c187bbcc9fecfbdde4f33fee56bdeef29c4"]]
+#: src/views/tags/TagsGrid.qml:62
+msgid "Sort"
+msgstr "排序"
+
+#: src/views/settings/SettingsDialog.qml:91
+msgid "Sources"
+msgstr "视频来源"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7f69f920cc79dbe7e4bf435fd310a23cbe878d5273f59a29fe92b411be4e2a09",
+# "contextual:54ab13b9145b3a6df01c56c9f594107303375c0c340467511ebf6690b744b2f9"]]
+#: src/main.qml:520
+msgid "Stretch to Screen"
+msgstr "填充屏幕"
+
+#: src/main.qml:539 src/views/player/MPVPlayer.qml:83
+msgid "Subtitles"
+msgstr "字幕"
+
+#: src/views/SelectionBar.qml:96
+msgid "Tag"
+msgstr "标签"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["269635727321c64f44eb1ca366baec5762134d215bb7f0a0a1362a22df1d5267",
+# "contextual:4cffa20e554ef43c24fee84ffebe4619f64bf94434dc9a890ebdd34a9ffb2e1a"]]
+#: src/views/ItemMenu.qml:47
+msgctxt "@action:inmenu"
+msgid "Tag"
+msgstr "标记"
+
+#: src/main.qml:684 src/models/tagsmodel.cpp:20 src/models/tagsmodel.cpp:58
+#: src/views/settings/ShortcutsDialog.qml:45
+msgid "Tags"
+msgstr "标签"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["abc0f719a03d2c87573c7ab3d95c435b8c0068f6ded12259d1f14d2add91aad8",
+# "contextual:1ddefd82d7b0004d21ba3b4f5f4eaf03f9bdd2f3e8381bdc7c3c323ba60ab5b6"]]
+#: src/views/tags/TagsView.qml:41
+msgid "There are no videos associated with this tag."
+msgstr "没有与该标签关联的视频。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["856284c4de6cfbda2c7b91befe19911044d2d9c17c95bf77cb2d9ee86965553a",
+# "contextual:376e9d474fcc828c898be438b2d793367f68b3e38ebcb5c6e25b9796970d7462"]]
+#: src/views/collection/CollectionsView.qml:363
+msgid "There are no videos in this collection."
+msgstr "从设置中添加视频源以浏览收藏集."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7ab9b3921501600c10b39b95a4ed5917a4594db799518e09a6ea9907204ca442",
+# "contextual:700b3e550457e1ce4147288d4d2b57fc7c0764057ed45221b84060dbd99e1580"]]
+#: src/main.qml:816 src/views/BrowserLayout.qml:31
+#: src/views/BrowserLayout.qml:142
+#: src/views/collection/CollectionsView.qml:126
+msgid "Title (A-Z)"
+msgstr "标题（A-Z）"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0fb2ee3cc4d055becd454254b65dc666ef5c1f9e4eca7f4b8ad1cef187b0db01",
+# "contextual:a176f3437d8415282e8d0a7d7e2c0375f4ae0157cfd52a6ed912a627f7de089c"]]
+#: src/main.qml:829 src/views/BrowserLayout.qml:32
+#: src/views/BrowserLayout.qml:155
+#: src/views/collection/CollectionsView.qml:139
+msgid "Title (Z-A)"
+msgstr "标题（Z-A）"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["aa8b6477c2ce1916f67d5d022c4b2b583f00069e16b08df1d1b6cdf82d1150c1",
+# "contextual:5501db34c4f2e90a665616d1640f8283f655aac4e5d389baf7be2809f2a60443"]]
+#: src/views/settings/ShortcutsDialog.qml:204
+msgid "Toggle Full Screen"
+msgstr "切换全屏"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["83d7141f672eecfee619f2e58226ba6139813498fdcd162705936d0a995bc96c",
+# "contextual:9afeb2d78f045eddd5eb402d03014ad7ab814c0ca6de08b34f3c2485cd3d0028"]]
+#: src/main.qml:469
+msgid "Toggle sidebar"
+msgstr "切换侧边栏"
+
+#: src/main.qml:319
+msgid "Type"
+msgstr "类型"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["901177de9b835219c9ab2e7369382cc8c6c2ec73fba82d764525f6d5df29a49e",
+# "contextual:d7f9efe404c1a20f58327f9b63659a6c0c18f180f3e845295512214c1c5e4a80"]]
+#: src/main.qml:894 src/views/BrowserLayout.qml:37
+#: src/views/BrowserLayout.qml:220
+#: src/views/collection/CollectionsView.qml:204
+msgid "Type (A-Z)"
+msgstr "类型（A-Z）"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f34c3557ab55a7adb16441efb0074f9a94ba4e9ce468d0c1ff7eca940f479b6a",
+# "contextual:03bf265c0777a2298bfc4af7c6f653d7a58eea2d5411731fca7c65571230dfcb"]]
+#: src/views/settings/SettingsDialog.qml:22
+msgid "Use hardware acceleration for playback when available."
+msgstr "在可用时使用硬件加速进行播放"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c20f7618d330a854e70c918789c8028a6ef3e642e7e6abac8e337aba741b3716",
+# "contextual:4ca95832daa4bc6f8d2efe2c9bafdff5076e89d2e44560bf3bba6ef2930fde26"]]
+#: src/models/tagsmodel.cpp:12
+msgid "Videos"
+msgstr "视频"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b4177e193483ebe17304b9496ec2eda73bc9f8d0cb1af516bd8fe33e95ba8921",
+# "contextual:1318f771cde64642bd2eaa07820723c1af5b3491f437579d8ed5b313fb72f601"]]
+#: src/views/settings/ShortcutsDialog.qml:158
+msgid "Volume Down"
+msgstr "降低音量"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["761cfbdcc1115f306284d4bac2695791709cad7d4ed3fb55f7f7232240dd7dc8",
+# "contextual:d7202b8519c2dc1727ababe39aa578067b0ef8775dddccc07dfff703d42f85dd"]]
+#: src/views/settings/ShortcutsDialog.qml:145
+msgid "Volume Up"
+msgstr "提高音量"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9c9e257ab14b68edb43144a28270f56c8cded8aee2b4573554149e4a1e22e9b9",
+# "contextual:276fd101b52d148d12d8596603b015274adf6f40cf39592db8ba62e527b8f9cf"]]
+#: src/main.cpp:123
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr "© %1 由 Nitrux 开发 | 使用 MauiKit 构建"
+
 #, kde-format
-msgid "Search..."
-msgstr "搜索..."
+#~ msgid "Custom API Key"
+#~ msgstr "自定义 API 密钥"
+
+#, kde-format
+#~ msgid "Search results"
+#~ msgstr "搜索结果"
+
+#, kde-format
+#~ msgid "No Results!"
+#~ msgstr "无结果"
+
+#, kde-format
+#~ msgid "Try with another query"
+#~ msgstr "尝试再次搜索"
+
+#, kde-format
+#~ msgid "Search videos..."
+#~ msgstr "搜索视频..."
+
+#, kde-format
+#~ msgid "Delete files?"
+#~ msgstr "删除文件？"
+
+#, kde-format
+#~ msgid "Are sure you want to delete %1 files"
+#~ msgstr "您确定要删除 %1 个文件吗？"
+
+#, kde-format
+#~ msgid "Delete"
+#~ msgstr "删除"
+
+#, kde-format
+#~ msgid "Cancel"
+#~ msgstr "取消"
+
+#, kde-format
+#~ msgid "Open URL"
+#~ msgstr "打开 URL"
+
+#, kde-format
+#~ msgid ""
+#~ "Enter any remote location, like YouTube video URLs, or from other services "
+#~ "supported by MPV."
+#~ msgstr "输入一个远程位置，例如 Youtube 视频 URL，或来自其他 MPV 支持的服务的位置。"
+
+#, kde-format
+#~ msgid "Now playing"
+#~ msgstr "正在播放"
+
+#, kde-format
+#~ msgid "Nothing Here!"
+#~ msgstr "暂无内容"
+
+#, kde-format
+#~ msgid "Open a new video from your collection or file system."
+#~ msgstr "从您的收藏集合或文件系统中打开一个新视频。"
+
+#, kde-format
+#~ msgid "Toggle SideBar"
+#~ msgstr "显示/隐藏侧边栏"
+
+#, kde-format
+#~ msgid "Search %1 video"
+#~ msgid_plural "Search %1 videos"
+#~ msgstr[0] "搜索 %1 条视频"
+
+#, kde-format
+#~ msgid "Add a new video source or open a file."
+#~ msgstr "添加新的视频来源或打开文件。"
+
+#, kde-format
+#~ msgid "Open file"
+#~ msgstr "打开文件"
+
+#, kde-format
+#~ msgid "Add sources"
+#~ msgstr "添加来源"
+
+#, kde-format
+#~ msgid "UnFav it"
+#~ msgstr "取消收藏"
+
+#, kde-format
+#~ msgid "Info"
+#~ msgstr "信息"
+
+#, kde-format
+#~ msgid "Share"
+#~ msgstr "分享"
+
+#, kde-format
+#~ msgid "Queue"
+#~ msgstr "加入播放队列"
+
+#, kde-format
+#~ msgid "Select"
+#~ msgstr "选择"
+
+#, kde-format
+#~ msgid "Show in folder"
+#~ msgstr "打开所在文件夹"
+
+#, kde-format
+#~ msgid "Delete file?"
+#~ msgstr "删除文件？"
+
+#, kde-format
+#~ msgid ""
+#~ "Are sure you want to delete \n"
+#~ "%1"
+#~ msgstr ""
+#~ "您确定要删除 \n"
+#~ "%1 吗？"
+
+#, kde-format
+#~ msgid "Add videos to the playlist."
+#~ msgstr "添加视频到播放列表。"
+
+#, kde-format
+#~ msgid "Un/Fav"
+#~ msgstr "收藏/取消收藏"
+
+#, kde-format
+#~ msgid "Export"
+#~ msgstr "导出"
+
+#, kde-format
+#~ msgid "Volume Step"
+#~ msgstr "音量调整步长"
+
+#, kde-format
+#~ msgid "Sorting by"
+#~ msgstr "排序依据"
+
+#, kde-format
+#~ msgid "Change the sorting key."
+#~ msgstr "选择排序依据的条件。"
+
+#, kde-format
+#~ msgid "Title"
+#~ msgstr "标题"
+
+#, kde-format
+#~ msgid "Date"
+#~ msgstr "日期"
+
+#, kde-format
+#~ msgid "Sort order"
+#~ msgstr "排序顺序"
+
+#, kde-format
+#~ msgid "Change the sorting order."
+#~ msgstr "选择排序顺序。"
+
+#, kde-format
+#~ msgid "Ascending"
+#~ msgstr "升序"
+
+#, kde-format
+#~ msgid "Descending"
+#~ msgstr "降序"
+
+#, kde-format
+#~ msgid "Use the sorting preferences globally for all the tabs and splits."
+#~ msgstr "将排序选项全局应用到所有标签页和拆分窗格。"
+
+#, kde-format
+#~ msgid "Audio"
+#~ msgstr "音频"
+
+#, kde-format
+#~ msgid "Preferred Language"
+#~ msgstr "首选语言"
+
+#, kde-format
+#~ msgid "Preferred language if available."
+#~ msgstr "首选语言 (如果可用)。"
+
+#, kde-format
+#~ msgid "Add"
+#~ msgstr "添加"
+
+#, kde-format
+#~ msgid "Remove source"
+#~ msgstr "移除来源"
+
+#, kde-format
+#~ msgid ""
+#~ "Are you sure you want to remove the source: \n"
+#~ " %1"
+#~ msgstr ""
+#~ "您确定要删除此来源吗： \n"
+#~ " %1"
+
+#, kde-format
+#~ msgid "Filter"
+#~ msgstr "过滤"
+
+#, kde-format
+#~ msgid "There's no videos associated with the tag"
+#~ msgstr "该标签没有关联视频"
+
+#, kde-format
+#~ msgid "Start searching for online videos."
+#~ msgstr "开始搜索在线视频。"
+
+#, kde-format
+#~ msgid "Search..."
+#~ msgstr "搜索..."
