@@ -22,34 +22,34 @@ msgstr ""
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["0885c2787216845fea833fe98bb592a697551fe53c60d2419201b19c7a3d641b",
-# "contextual:496f67dec331be4ba640447a0fea1717cd40d66495b7ea7127a45bea78198bf0"]]
+# "contextual:1b08f0ec4efc5a619de1b7cf30c1d2154db3473da92e62e2f5fa366697d05afe"]]
 #: src/views/ListDelegate.qml:29
 msgid "%1 %2"
 msgstr "%1 %2"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["7b06f36de34490f692afbbe97cd4e7fd8700fc0b43a0e441da69b44379099987",
-# "contextual:8d5e034c3fccf8915b554f40c72a491738342e22b908ac86ba84cd9a5b8a6abf"]]
+# [["8c0ec40549de45068d6c6f4633740b166d1bad1519cab5fba30f00f6f9efeb0b",
+# "contextual:089b84305c9a68c02ec3162b06c87c496eca24541ab0512414538f8d2a854a7a"]]
 #: src/views/ListDelegate.qml:18
 msgid "%1 B"
-msgstr "%1 B"
+msgstr "%1 KB"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["2747933a5ed25da353ca60ffe4824c774a64bd834dc530c6057902bfdecb31b9",
-# "contextual:7cdbd3c11b24c80aa05277d046e1955ef3f9ca07e24d6a16ae3ef7661501f28d"]]
+# [["7f2cd0da079895d2df7eae07abef851e2654de548373aa6d37b42ae9456aa1b3",
+# "contextual:f3fc03729b464c88f8a0c139e944810ec59e6ca6685f7c585c9f18fd9d538b1f"]]
 #: src/main.qml:1260
 msgid "+5s"
-msgstr "+5s"
+msgstr "+5 segundos"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["66ac83d08345d5755c2b38d8c84434144cdf882e7ee7d06aae09a7df732d9144",
-# "contextual:da188ceb4b324e69dc1832042fd796dcdb33f4c3d66d0f2db16d0f80cc58a87e"]]
+# [["1ec33767ac328e96f921842e80c5da6e736f9ebe65c96e93b94ea60a87d2863a",
+# "contextual:7303891c66aec36aa1ace5d1b030ebda21b326599faa56e0a270de52fe47c180"]]
 #: src/main.qml:1150
 msgid "-5s"
-msgstr "-5s"
+msgstr "-5 segundos"
 
 #: src/main.qml:590 src/views/BrowserLayout.qml:252
 #: src/views/collection/CollectionsView.qml:236
@@ -60,7 +60,7 @@ msgstr "Sobre"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["d98056701dc60c18448f12a0f11d1670bc00aae4656d585febf49f939b82c3e6",
-# "contextual:5877f04cff91fd86eaa738c7d5a6a9dde2ae8907ac4949973307aee2dadaec48"]]
+# "contextual:ad01d73681cb2cf8650b8c2d12851f073016b8dfd401bd571a4f71f61756b54e"]]
 #: src/views/settings/SettingsDialog.qml:128
 msgid "Add Source"
 msgstr "Adicionar Fonte"
@@ -73,7 +73,7 @@ msgstr ""
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["6d4074072923755bc1be1fa0e54abb8c88e1bd2c015e36603ea53f27e0593bae",
-# "contextual:9263b8cf6ea689684c28a491c573faa7be106fa760e6a4d71dce98f495aa1a74"]]
+# "contextual:efdab5138c62908bd328e6f55cf75aefee78bb3d09d89b8a47a7058a0a24610a"]]
 #: src/views/collection/CollectionsView.qml:289
 msgid "Add a video source from Settings to browse collections."
 msgstr ""
@@ -82,21 +82,21 @@ msgstr ""
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["161b83b0d70b1e3a3b5f9214d4722f66a9e43eb8f7e27ad3342851724ec1977d",
-# "contextual:2cd3efccb00e990a0d250aeb183490bc68a432ec35aa656ff35e1f0179ccc8ae"]]
+# "contextual:bbbd6505b096dcabedae342cf0c68f86afece4f5191ee902af888ac3414a867f"]]
 #: src/views/SelectionBar.qml:81
 msgid "Add to Playlist"
 msgstr "Adicionar à Playlist"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["9c6d80f32f77439d33272e70f53e46d123313808905f01bd95594414396a3ab6",
-# "contextual:0b9f76832e3e7026b3db38c5e351f6081d6b9cf8aaf4f8cd13984d1a772b817a"]]
+# [["e684184302749ed351e8164f389d8eb4528cc662387b5696b64df8ed78967259",
+# "contextual:17bda9ef498adbf804c80b9cb35ff53cbcc2a32f7e8c0e02bfe532f0c3438c97"]]
 #: src/views/settings/SettingsDialog.qml:163
 msgid ""
 "Are you sure you want to remove the source:\n"
 "%1"
 msgstr ""
-"Você tem certeza de que deseja remover a fonte: \n"
+"Você tem certeza de que deseja remover a fonte:\n"
 "%1"
 
 #: src/main.qml:548 src/views/player/MPVPlayer.qml:115
@@ -105,15 +105,15 @@ msgstr "Faixas de áudio"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["f34266dda6746cb0af0fce781060fcb2cd031ddd223d559e094c365c5887e9e8",
-# "contextual:80e845aaf800e9501326da33635d3f8d22ebc67399308a55506213ac5a991f31"]]
+# [["b37c7b2159c35b8df5eca97802743d7db714bf273b1985e154929886bf13430b",
+# "contextual:c90bc072e869047c7046e3b236087be4ccfd36366f0ef686b18af59b0123bbd9"]]
 #: src/views/settings/SettingsDialog.qml:48
 msgid ""
 "Automatically play the next queued video when the current video ends or is "
 "removed."
 msgstr ""
-"Reproduz automaticamente o próximo vídeo da lista quando o atual terminar ou"
-" for removido."
+"Reproduz automaticamente o próximo vídeo da lista de espera quando o vídeo "
+"atual terminar ou for removido."
 
 #: src/main.cpp:121
 msgid "Browse and play your videos."
@@ -122,23 +122,23 @@ msgstr "Navegue e reproduza seus vídeos."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["df9189ae95c95b4c7b3bb2c1667f53a83969da2a0e2e9914326358372d4fdc52",
-# "contextual:cb00ee1fd5d1141863f1b357c102da28a9464745e8ca21956fe3fa93c03cb2a9"]]
+# "contextual:977260541b37aca2f6e6ad1b2b36f192404b5aaa4bd001a26b62a75d89ac5c25"]]
 #: src/main.qml:1498
 msgid "Choose something from your library to start watching."
 msgstr "Escolha algo da sua biblioteca para começar a assistir."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["179b71a0db98c84e3b09332a4fa1f7dea4c1b6ac37980b2765a9aed7a20afed2",
-# "contextual:c2f5624a6ee8fe4cbe851e011713a08e1f235818c31af3a7afd3ea3e7b002267"]]
+# [["469bded5d66bd5b31e4c37ebddd0279f4e0b0ad5b66b3ca608b520b6de45c311",
+# "contextual:ad2b6c51109765849cf0cd0730dd17e8d7951d05be7329864dc4616cddddb700"]]
 #: src/views/settings/SettingsDialog.qml:73
 msgid "Choose what happens after the current video finishes."
-msgstr "Escolha o que acontecerá após o término do vídeo atual."
+msgstr "Escolha o que acontecerá após a conclusão do vídeo atual."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["51f3ded6142462ab5410430804483f4ec9f7290ad3842735231d908e42db9e18",
-# "contextual:2f6bf016c3447273b4755496f7e96dd3c28e636445caca53d5a8abc7aac035b8"]]
+# "contextual:c85f79a5055c1ec2e1fd7680601b169ad85052a3350f24370ea57e64528e1664"]]
 #: src/views/player/Playlist.qml:85
 msgid "Clear playlist"
 msgstr "Limpar lista de reprodução"
@@ -149,11 +149,11 @@ msgstr "Clip"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["f28a8c06c215a864b562d53ca337d86b2cc99178ead98a535f4182a09ec3fa5f",
-# "contextual:8442e57153709c2f484ce1a2f03c08d431255689226641d81c58c10022bd87e4"]]
+# [["58951dcb8e5a7a4055480fc7c71b518afc860d9e4c5b3537f260f35c244d2815",
+# "contextual:2e0c6ae2915d8e05b9736d98e353424a0ec8b86bb8c180895177fefc3a87f3cb"]]
 #: src/views/settings/ShortcutsDialog.qml:217
 msgid "Close Sidebar or Exit Full Screen"
-msgstr "Fechar barra lateral ou sair de tela inteira"
+msgstr "Fechar a Barra Lateral ou Sair da Tela Total"
 
 #: src/models/tagsmodel.cpp:13
 msgid "Collection"
@@ -162,7 +162,7 @@ msgstr "Coleção"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["278812ef6c5acddf35ca29acab06ee0f8a6140064da0f7efdc4a3743de149cc7",
-# "contextual:8fe7f9f779626bfb39a57f54bceb652be9267840e8344230751532c5c255a836"]]
+# "contextual:13c784844ae3955fdc09e7325a7ecffbf01275258d36c7fa70b78ce513b90bd9"]]
 #: src/views/settings/ShortcutsDialog.qml:31
 msgid "Collections"
 msgstr "Coleções"
@@ -170,7 +170,7 @@ msgstr "Coleções"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["e7769e023cb383433d8e1c0817577138ee80ac5fea0570204dc4cb419f2e3df5",
-# "contextual:6b96d4fe37942ef4e71475171ca3b5650acedaeebf7721927b4f8efa42724bd0"]]
+# "contextual:fd3deda6c3c02771ac52242bc860b8784fff5d1d9c7997acdc3ac917084b2424"]]
 #: src/views/ItemMenu.qml:31
 msgctxt "@action:inmenu"
 msgid "Copy Path to Clipboard"
@@ -178,47 +178,47 @@ msgstr "Copiar caminho para a área de transferência"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["3f885693415c81c124b16dfd239f98b377a9e0abf05a945738726bbcc87c2ffa",
-# "contextual:35922949e9cd146972fcf0b1d8a939c8c0584045388ac78ac71f310480e63749"]]
+# [["7965113833b9cee2e92e2cb69d3f55c289511f242a09163e401cf8063e58c33e",
+# "contextual:8cc52e197deb87666f68e2ee17a38b66af34ed2bbe20d5ee47d901e6c655bbe9"]]
 #: src/views/player/Playlist.qml:216
 msgid "Could not open playlist"
-msgstr "Não foi possível abrir a lista de reprodução"
+msgstr "Não foi possível abrir a lista de reprodução."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["a7778ea892cc5cb392be6d5ba40549b6b66387135a35157507554e09ab47524f",
-# "contextual:0faff581b14a8ea993bea9ee65570053a573903f40496cc2dcca2cd6b56ee706"]]
+# [["a562f9b84287e78b627cf4dbc26ec011b2728f79a2347b49b6117f1336be5ce3",
+# "contextual:c0b681984fffd3274a72a4047835c6c80e6cb80e757c88cdee75c41e250a2f37"]]
 #: src/views/player/Playlist.qml:245
 msgid "Could not save playlist"
-msgstr "Não foi possível salvar a lista de reprodução"
+msgstr "Não foi possível salvar a lista de reprodução."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["6ca5404dba48c046e2a8606e1e85b3904a903f62206f515c53199c894709134a",
-# "contextual:2a262733623550fc3963ad2318ee85e8085721f1857c69593ad52e52b6d5de12"]]
+# [["853bfff89fd394b318bd8478a6e1c2d5e90285dc70b6d3689fa2eee9816b767b",
+# "contextual:c609869e3aa79fe399b08c5a0a0c1d969fc3dfde0923064c3be146ab45f5e88a"]]
 #: src/main.qml:510
 msgid "Crop to Screen"
-msgstr "Recortar para tela"
+msgstr "Cortar para Tela"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["8bfa70dd02901ad58baf234c0260a79e22276374b5b2dd1afe58f1fad956c3f1",
-# "contextual:98b52a2b425ca4a39e7e3e968a7a3ec0430e9a46f690411d73c075ae3c8d2fcb"]]
+# [["d9c037d5dc5d0a28af725430f3ddfbcf7892f3784ea9e18bb8acb3618a81b7bf",
+# "contextual:6064eb261c08c01338b40123cc60381212a75c4ff00197d8324be9a30db0774d"]]
 #: src/main.qml:842 src/main.qml:986 src/views/BrowserLayout.qml:33
 #: src/views/BrowserLayout.qml:168
 #: src/views/collection/CollectionsView.qml:152 src/views/tags/TagsGrid.qml:76
 msgid "Date (Newest)"
-msgstr "Data (Mais recente)"
+msgstr "Data (Mais Recente)"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["95544dfd8d17f57765bd072d377a40b654501d8c9184b73eac513f13fa38db5a",
-# "contextual:63e3d72ad62712384d666378171e77d2807a6dcc8f0b44d1ac7f65106805a4db"]]
+# [["b549ec75f476e519d06af2993c0b6ea66611aaef786d71b2ef288135788d5abe",
+# "contextual:c66efdd1c26875b0d5b63986e052d02dacd968a5a86bcbe8797780c028c095f1"]]
 #: src/main.qml:855 src/main.qml:995 src/views/BrowserLayout.qml:34
 #: src/views/BrowserLayout.qml:181
 #: src/views/collection/CollectionsView.qml:165 src/views/tags/TagsGrid.qml:77
 msgid "Date (Oldest)"
-msgstr "Data (Mais antiga)"
+msgstr "Data (Mais Antiga)"
 
 #: src/main.cpp:126 src/main.cpp:127
 msgid "Developer"
@@ -230,11 +230,11 @@ msgstr "Downloads"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["30a4f0317f0736e0fb5a8a9855dabc52cd6f41f4e937df08c6784d5dfb734d23",
-# "contextual:75acbad2cdfd38aaaf6ad43c7f3a40efaec79d01c790f9320326cd02ea7bc49c"]]
+# [["1ea619b7211d2c15ef2d648e96c2398206e5f63ebba5192999b8c42d98fce715",
+# "contextual:b7622f86f27bc2e1e604eea01758ffee766d79e3b31f12c4ac46f7681bce9a23"]]
 #: src/main.qml:487
 msgid "Exit Full Screen"
-msgstr "Sair de tela inteira"
+msgstr "Sair da Tela Cheia"
 
 #: src/models/tagsmodel.cpp:10
 msgid "Favorites"
@@ -242,27 +242,27 @@ msgstr "Favoritos"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["e615370145804906d66c387ed5ec3d14ed5a0ded2c54953ec69c0a8058de3fe1",
-# "contextual:e1de80be796668b98bd6c245cb2c1d3df6f82aaf6d7cb41ca3fbdb686c14f00e"]]
+# [["11ba39a88dedd74c62d4e6bab43a2b34875fec203e761a2efa276489bcd652d0",
+# "contextual:e60704f0416fc6aaffa850cc87c228113b0b3470f0cce97a84456c965cdcee53"]]
 #: src/main.qml:298
 msgid "File Information"
-msgstr "Informações do arquivo"
+msgstr "Informações do Arquivo"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["67215c6729dd50907fe2a1cdb22250ac3e25d4e39769bc7259372606921e7248",
-# "contextual:003f4e05a3d6c1ea86a6a9d3b5caa4487b8c032ab323fdfd9a16e327020a6bb1"]]
+# [["1ec633ef599ab26a101c29984015cd061ec479efca587712aa985e5e07db3df2",
+# "contextual:18059607213b1589665fed71da734c6bea4495d6da13cc31643800ba9cc798b6"]]
 #: src/main.qml:500
 msgid "Fit to Screen"
-msgstr "Ajustar para tela"
+msgstr "Ajustar para Tela"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["db13f609c2ab25bd5248ab4f7a9b7ade942847bd444a4575f88f348424ec6f44",
-# "contextual:75acbad2cdfd38aaaf6ad43c7f3a40efaec79d01c790f9320326cd02ea7bc49c"]]
+# [["1dfa15614e9a2c72efcb2b528899286aca694ff682ae2d2e5e6629e3d065f600",
+# "contextual:b7622f86f27bc2e1e604eea01758ffee766d79e3b31f12c4ac46f7681bce9a23"]]
 #: src/main.qml:487
 msgid "Full Screen"
-msgstr "Tela inteira"
+msgstr "Tela Cheia"
 
 #: src/views/settings/SettingsDialog.qml:17
 #: src/views/settings/ShortcutsDialog.qml:186
@@ -271,12 +271,12 @@ msgstr "Em geral"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["101101dc85c690964995598c46066c3f873b6e3e5350c3ab7a3a5cba40ff8df5",
-# "contextual:5d67aad8443f37d476f8d9bd7ddae2f16bedb5fc3a4d5001c82de18b10d62c0f"]]
+# [["359e6ae42f0bc0c111e7918939225259bede54297a83563eeb63931a30fcd040",
+# "contextual:c1ae3087dbbf2e0d961b3dffd1d0d699ed67be88696e2f5e2252470b7758722d"]]
 #: src/views/settings/ShortcutsDialog.qml:14
 msgid ""
 "Global shortcuts for opening media and switching between Clip sections."
-msgstr "Atalhos globais para abrir mídias e alternar entre seções de clipes"
+msgstr "Atalhos globais para abrir mídias e alternar entre seções de clipes."
 
 #: src/views/settings/SettingsDialog.qml:21
 msgid "Hardware Decoding"
@@ -284,28 +284,27 @@ msgstr "Decodificação de hardware"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["1ccc6a27aef7105c30f10595be5b83191ae2f86c8708e42e4afb96796ba50e16",
-# "contextual:ba17f703bbbe910f1a4929ffa059a2266de2d5a2f8092629db82c0bf5a0acb24"]]
+# [["997a8e74d0b30434fc02d22bd329ad831ea2174cce24efdc1eed66134896451b",
+# "contextual:b6b44bf7ef239d3dfa00ee597a15aea036758b732c00f458f4811eead8094532"]]
 #: src/views/settings/SettingsDialog.qml:34
 msgid "Hide Player Chrome in Full Screen"
-msgstr ""
-"Ocultar a barra de navegação e os controles de reprodução em tela cheia."
+msgstr "Esconder a barra de ferramentas do player em tela cheia"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["dba7e9fd27295081c59c1adb28143c5c2898e9a765e1239e015a69be62996afa",
-# "contextual:abae0c1944bcac27bdd2e23d4a7ed6e2f2ae075b319b21480bb56d818c43645d"]]
+# [["a0c38be027615b1156793fafecfe47d01ecbd36c28389c17ef50384e95724167",
+# "contextual:9e8aea3ed31c14af2f7ba466e121cfeebca0f3498058c27513583ba0085c6f40"]]
 #: src/views/settings/SettingsDialog.qml:35
 msgid ""
 "Hide the header and playback controls while watching videos in full screen."
 msgstr ""
-"Reproduz aleatoriamente um vídeo da lista ao avançar ou retroceder na "
-"playlist."
+"Esconda o cabeçalho e os controles de reprodução enquanto assiste a vídeos "
+"em tela cheia."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c9169c12cba9cf64fb4df0cc828ac37e2301064779a42d49e63e1a7c99db956d",
-# "contextual:a7bc6b595d54d331c7c3fb02d44c92c7e97288261aca6f29b240fde863fe6270"]]
+# "contextual:e899a20ceb30ff9b25829e34a94e165134ffefef3c6dcf65559d32e4e31fa781"]]
 #: src/main.qml:679 src/views/settings/ShortcutsDialog.qml:13
 msgid "Library"
 msgstr "Biblioteca"
@@ -313,7 +312,7 @@ msgstr "Biblioteca"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["f044c6c4e65a89d60362a3dabb8711112e4882aa2b1cf0cacf8e4efe3812a2ab",
-# "contextual:9caad59dffd95d53fbe6251577027f42165e0ac80ada71032874414beaebc06c"]]
+# "contextual:b4735cdd0701d400198089506c99a686f098e51558f13d3319e98c39e355360d"]]
 #: src/main.qml:308
 msgid "Metadata"
 msgstr "Metadados"
@@ -321,23 +320,23 @@ msgstr "Metadados"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["079552d3fad410a57de0b9a8b44a6118d91f7b8682f71876174ed1eb747caafb",
-# "contextual:3d1611bb83fee37d5661fd65a5db526c01f622ced378dc9ad8757069d26ab2ce"]]
+# "contextual:e31b502e52c40dda75ca4219b1fc2ddec6bc748bd0943b4f8c36774e397d799b"]]
 #: src/main.qml:331
 msgid "Modified"
 msgstr "Modificado"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["1a2aeee6e8bee4072d8939d5a112e0cdb9dc378e2e25a0d978976b1c5b29de85",
-# "contextual:86eeeaefb81c96d99ac402174e4700715e0b78a1787bafe5d1e02712cf1999b6"]]
+# [["67afbeec3df01c59b7050d95b9807b4bda946859e88e50dafc3d6e2860dcfd6e",
+# "contextual:1af3c092acb0ea635162a7272dbcbdc867046fe1b38ac922fdccbea4794c7fdc"]]
 #: src/views/settings/ShortcutsDialog.qml:171
 msgid "Mute"
-msgstr "Mudo"
+msgstr "Desativar"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["5086900635fec3efdf730450a45b60a3f56059cf37e68369ac7c4b8eeeca3db5",
-# "contextual:8057fa9bf897bc3ccc1a3728ddf581b86f54c93c15f25d8817dc15c06134d9c1"]]
+# "contextual:08fe24cfbd87807ba9c1d8beacd04284cc7941c04f19e984897f79ffe1f2be08"]]
 #: src/main.qml:312
 msgid "Name"
 msgstr "Nome"
@@ -345,7 +344,7 @@ msgstr "Nome"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["e21e118b6ce8a385d309ba232202e19be14bcdb3a12d2e9638199f41be97e60c",
-# "contextual:1d3b1037bb67005323df21095d571375fed109c9cb1b49e99bcc13e386b15be3"]]
+# "contextual:974e931a70582ab691fa5f19700e6a19869ad651e519666b112321d11b35f142"]]
 #: src/main.qml:968 src/views/tags/TagsGrid.qml:74
 msgid "Name (A-Z)"
 msgstr "Nome (A-Z)"
@@ -353,18 +352,18 @@ msgstr "Nome (A-Z)"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["6d0a28711618264bf040b0608bb46fb9cc12f800728b5dfedd705d87debf5af4",
-# "contextual:2524605739d44552db8549730176511bdb87e80bdac0dc0023d82f2b455b4634"]]
+# "contextual:2f83200b42102823e3d3e8ed73a14dfdfa982bce3f7cd1d0999dbb197cb78716"]]
 #: src/main.qml:977 src/views/tags/TagsGrid.qml:75
 msgid "Name (Z-A)"
 msgstr "Nome (Z-A)"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["faa4139cfdebd9cdb9753e3756fd88edcc14bf74cbeaf37fe18dced9d11db235",
-# "contextual:dd3daba47e8a9d464225adfc32a88d2876421305005e89b9d2259fda3d4c28b5"]]
+# [["2003ab52937b6a20277f8512d1e90c204a7023a3fc61cb7d0f05e50c868d2628",
+# "contextual:7aed62804fd3070d153354590ddb6b826312051063f099ca648377ec9759ff38"]]
 #: src/views/collection/CollectionsView.qml:288
 msgid "No Sources!"
-msgstr "Nenhuma fonte encontrada!"
+msgstr "Sem fontes!"
 
 #: src/views/tags/TagsGrid.qml:26
 msgid "No Tags!"
@@ -377,20 +376,20 @@ msgstr "Sem vídeos!"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["5167032eae78ecd616b64961c0c2fa5d1e4a436ac494560e49c285bc8d3db600",
-# "contextual:5d2dfe427dfb36bc1b9b21cf21635d8b4df5212a3aa009490a62516563271f14"],
-# ["779a0f4a7b15c8a5e2f616df2ad81f5933e6d4b4342bb48738ee15a17c2f5045",
-# "contextual:e2ea7d5510eb143ab9f3456e3977276fa681a8b1f4f8cc88a62be19575754664"]]
+# [["159dedebcb4851944044815cc2c59787d0cfdf56c25e2b29581e8c738e3f7c64",
+# "contextual:0ef59653a4631e3bb032b5d1a8f9f89b9e4cb8d81e8a9a437a68ed6fb683e0c8"],
+# ["f75576509692aa35f3e65fffea81e1dc2215dd522c4f0a1adad7c7eaa0416a00",
+# "contextual:836dd703294ef1a54af67dce870313d9cb77f61bf52710453baf5e2a22e50d42"]]
 #: src/views/collection/CollectionsView.qml:379
 msgid "No videos."
 msgid_plural "%1 videos"
-msgstr[0] "Não há vídeos."
-msgstr[1] "%1 vídeos"
+msgstr[0] "Nenhum vídeo."
+msgstr[1] "\"%1 vídeos\""
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["812fedb929b8a81405f79ac8c0484d90907dc2d82d1ddbc33c295a755975dc63",
-# "contextual:b38796ef6d63f6c3b32a7b09b23650ee740dfae24ce2dc03f58829d03c0abeaa"]]
+# "contextual:3fc057a1f5cbc7f158fe3c317d026ee53ec0354f65fa4d3edb2e0535958220b8"]]
 #: src/views/collection/CollectionView.qml:20
 msgid "Nothing here."
 msgstr "Não há nada aqui."
@@ -398,23 +397,23 @@ msgstr "Não há nada aqui."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["f47dfde9cb6fd44e4be5d25be16a8bea3bd596e711d262997e16f429a50a6f93",
-# "contextual:66f61be16e6abd96e2a779781fa5ee9a925c0f2de46e79d1a8260f288b321f07"]]
+# "contextual:8b12b624b996a097f885d12824f806017f27dba35a20da1a24d2fc61400e2d27"]]
 #: src/views/settings/SettingsDialog.qml:79
 msgid "Off"
 msgstr "Desativado"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["c4aa7aa3d0d686ebef4c701f7654039838a7fc9b8410876b240fa48f444fdb7c",
-# "contextual:54867d6f56da0826ee0f6b0231b23bc1414243d95e04883af6e067d4eb3cac94"]]
+# [["1f7fe7fed4001c80337b304567a86b6d5190f1418789262daf7c78625ebf0b56",
+# "contextual:b6ab0c525110199a98ee13c6756d0901b541a5bb73bf9efbd891ade19c0fe120"]]
 #: src/views/settings/ShortcutsDialog.qml:18
 msgid "Open Files"
-msgstr "Abrir arquivos"
+msgstr "Abrir Arquivos"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["6b3b243b095735f37a73646b21f2d8d845e0ee26089e8e03afd7be0eaf8da800",
-# "contextual:f3aa979afd8641ebeb91c25a0fb757c4f09c10c2bf624bd88cd0cd3623461daa"]]
+# "contextual:34933343eea55a0f1345979fbf1184cd2a247ebbf8f1dc315d5a4d517e97c276"]]
 #: src/views/player/Playlist.qml:32
 msgid "Open playlist from file"
 msgstr "Abrir lista de reprodução a partir de um arquivo"
@@ -422,7 +421,7 @@ msgstr "Abrir lista de reprodução a partir de um arquivo"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["31591bad64b801fe87c01cca79cc657012befc3f943fa99f1ca655c13a7d2457",
-# "contextual:47c9cbc7d6b232f9fb5eff81c2e2755946d0ca317ec3934615c19d6217d00d70"]]
+# "contextual:ac68322077c9fe7f1802706804df3e64870d6e7a08e3f952f0af0b752de6cd2d"]]
 #: src/main.qml:337
 msgid "Path"
 msgstr "Caminho"
@@ -430,7 +429,7 @@ msgstr "Caminho"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["cd25ee5b1db8f5b0aaf73d23695c2ece0eb6e8792cbc4e618013555411e5eafa",
-# "contextual:9f7c3b9ecc3ffccd4b712b5e1d957efd4b742cbc06332545d0684ba2f538b3d3"]]
+# "contextual:ff41f872ab2b39c82af45e5a352113303f7739eaac0e688c62ecbd66a4f4a99d"]]
 #: src/main.qml:1479
 msgid "Pause"
 msgstr "Pausar"
@@ -441,28 +440,28 @@ msgstr "Reproduzir"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["dba7e9fd27295081c59c1adb28143c5c2898e9a765e1239e015a69be62996afa",
-# "contextual:a1ac2afcf8787c0367ec5553793064b392045ac6c6b273cddd95b6d4e19e39e6"]]
+# [["fee4074e9711ddcb85a8229804a29a5dca31910ffd994ecc570b0da038a3b542",
+# "contextual:b3943797ddd509a5f2ec2ad140ddd27a7a7e8812a64a535c4393c1300b8b124c"]]
 #: src/views/settings/SettingsDialog.qml:60
 msgid ""
 "Play a random queued video when moving forward or backward through the "
 "playlist."
 msgstr ""
-"Reproduz aleatoriamente um vídeo da lista ao avançar ou retroceder na "
-"playlist."
+"Reproduzir um vídeo aleatório da lista de reprodução ao avançar ou "
+"retroceder na mesma."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["807d1e6f5ecee5a3756e0ea73eef9ef9401694110ec5ad8fa652e0227f3fcaa7",
-# "contextual:32f47ca53bcd8a83343fd7aa01ba4d30014a917aa5764c867ca390bb92d08745"]]
+# [["979c97120abf584182f9aee10dd61acac061589064b8b1f96493dbabbbff5800",
+# "contextual:6a8dfb6ce22d80c449a4f3ff0f60b3690841d23727aab68c8c30865d3d2b9764"]]
 #: src/views/settings/ShortcutsDialog.qml:80
 msgid "Play or Pause"
-msgstr "Reproduzir ou pausar"
+msgstr "Play ou Pausar"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["3593d4fbb5031d475044b0a6e548c375ab4f72c5b202ecbf8eaed5ab0b994a4a",
-# "contextual:3a197de5220fdd0d511e7bada81957a31c2650f72935f537c4049bdc5b8cdc42"]]
+# "contextual:356bf7c763b2d8d0f9b16c7c9538b50f0d42ca4c65b992bf6bd3676829e4cfa7"]]
 #: src/views/player/Playlist.qml:100
 msgid "Play videos from your library to build a playlist."
 msgstr ""
@@ -475,7 +474,7 @@ msgstr "Reprodução"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["8473740fd2720219ffe35ca852cc6e68465a58d20be2736eb3a80ffa63f31b29",
-# "contextual:379650e1b6bdbbf9c6b1f9972bcf26db35668a8d80c9a70e172dbb8c82be9eee"]]
+# "contextual:51ce1a2cb25feca146e57256a39632d17224f63a0fbcad1c5af719440511a997"]]
 #: src/views/player/Playlist.qml:76
 msgid "Playback mode: Normal"
 msgstr "Modo de reprodução: Normal"
@@ -483,7 +482,7 @@ msgstr "Modo de reprodução: Normal"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["5d4c54f3a177f59589ab51e65b28f1bc192f509cce41b5b17eb542be7272713a",
-# "contextual:379650e1b6bdbbf9c6b1f9972bcf26db35668a8d80c9a70e172dbb8c82be9eee"]]
+# "contextual:51ce1a2cb25feca146e57256a39632d17224f63a0fbcad1c5af719440511a997"]]
 #: src/views/player/Playlist.qml:76
 msgid "Playback mode: Shuffle"
 msgstr "Modo de reprodução: Aleatório"
@@ -491,31 +490,31 @@ msgstr "Modo de reprodução: Aleatório"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["3738cbd719fcb587a3578ec0d69c20ee6955b6c864a67bdbdab6144114d638be",
-# "contextual:c9482bd6bcfc3df24b9ba3ccea4958d184502d0ec38e7198e296bf84f4e646e1"]]
+# "contextual:b1ee21952ce3c199f8841012c5ecc9306bf01f5fb33bfc6cbc4eb2da78ad6d10"]]
 #: src/main.qml:689 src/views/settings/ShortcutsDialog.qml:59
 msgid "Playlist"
 msgstr "Lista de reprodução"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["a91219a5381281579b29861acbbba04d5e16ee497ab358bb9d7167090d8a8d07",
-# "contextual:a8a2faadce4c6b57e8dc33f3f41c7cc13eacc3e997e6eba1b21fde72bbcdce18"]]
+# [["61814172df91650c2822b13cd57ba0ee9d22864ae27ffcc5c6673f22488c1302",
+# "contextual:685d5590b0bfed113b89c2f17a367740416b589040bbecb3d353bacbe9f48ea2"]]
 #: src/views/settings/SettingsDialog.qml:47
 msgid "Playlist Autoplay"
-msgstr "Reproduzir automático"
+msgstr "Reprodução automática da playlist"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["b490d6a915b207426f5b69460143f82b4323960193b80e171137b7afc4af218f",
-# "contextual:22d4a1091d48d4a9c141d215fb8e09ada9793c8ce7fce9f4a2398f941856fa57"]]
+# [["280454c4a6b7b2d27cef89dc7e1e223fb94c5d686af380757e8b6b6b66b0e663",
+# "contextual:db74658cae255c6c8202435e9cb6374f190faafa9b3325b9e6f64f86e96d1e8e"]]
 #: src/views/player/Playlist.qml:99
 msgid "Playlist is Empty"
-msgstr "Lista de reprodução está vazia"
+msgstr "A lista de reprodução está vazia."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["bf1944c5961440f8aa6f9005750adcd209442af8b8d3ba762efe15b71b5f803c",
-# "contextual:a7d77307fefb6ec855c21f7c163e3208e745eb04421142a351d08ab582473acf"]]
+# "contextual:d0530f7b327a16cdb3ebc56419c89d62195a32c2d742eeb62c066de589148eab"]]
 #: src/views/player/Playlist.qml:214
 msgid "Playlist loaded"
 msgstr "Lista de reprodução carregada"
@@ -523,18 +522,18 @@ msgstr "Lista de reprodução carregada"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["4b15e4cf114b8d10fb7eba6a168e81d69dbe884d56fa0673d403099a11f7492b",
-# "contextual:26a82d24784e70dd3ec5471df9d45982870c35f504c113313c030cc89bcd4643"]]
+# "contextual:9f263b42cee3d979f45ddb99e72c55b1eef6748cbc2b2ba10f31f6714380e8d3"]]
 #: src/views/player/Playlist.qml:243
 msgid "Playlist saved"
 msgstr "Lista de reprodução salva"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["c4959d55e9e343b0e2e3c592c28f302c92e061d3b3e1caf5df9847891a232ddf",
-# "contextual:ff305212fe934f1dfdd6decb02a99ae5e8e345bbbabbe5ad1f0de26045083366"]]
+# [["7a3cc762f94428c0a0b67aeae00a3fd378a3740d260e87167b01ec8a5a541c8e",
+# "contextual:770fb6255a9f460d3c5101bf329ab21fdab0616335fb6503e57ab7943fae60c3"]]
 #: src/main.qml:1495
 msgid "Ready to Play"
-msgstr "Pronto para reproduzir"
+msgstr "Pronto para assistir"
 
 #: src/views/SelectionBar.qml:110 src/views/settings/SettingsDialog.qml:167
 msgid "Remove"
@@ -543,7 +542,7 @@ msgstr "Remover"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["a3037dc71a43fa40bb1e03b5844b83474819caeffa882d2e7793e31daf092939",
-# "contextual:fb9ba83a43d9632e7b2a7060d679651bf12948eb7647fab2498b4a10f8e9713a"]]
+# "contextual:d455cf521a6bfa662c1d4249f839ce5b9a9ea33822a11e8f66bb27557a7e3b2d"]]
 #: src/views/ItemMenu.qml:62
 msgctxt "@action:inmenu"
 msgid "Remove"
@@ -551,16 +550,16 @@ msgstr "Remover"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["79132b3aa349808dee1ca7c105e2b8621035c854644279e192ff86b4fdd3fb7b",
-# "contextual:7df0262e1a9e44b31d2ee31bf03f7767826f56f93cd6e250bc21d4c60121ffa2"]]
+# [["cbc6e3ced10acb0e14a5b7af1635a8af9bfc5f4fd3643ee0dcd700353c60fb32",
+# "contextual:ac11913a0559dec4e7cfef0902314edffc805c6ce0ead6128159c765ca424526"]]
 #: src/views/settings/SettingsDialog.qml:162
 msgid "Remove Source"
-msgstr "Remover fonte"
+msgstr "Remover Fonte"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["9647dcab6beadb137024ccb484b4a534ac06127c5e5679bcb3fa74b05109cdce",
-# "contextual:4d947079f092d14bfdf5e605b949bff2a3c0fea4db647949f0eee17e37e83d86"]]
+# "contextual:8c4b7916430da8662a53f4cd7dc0da9c0ef36084b26481b98e61f389d27ab093"]]
 #: src/views/player/Playlist.qml:61
 msgid "Repeat: All"
 msgstr "Repetir: Tudo"
@@ -568,7 +567,7 @@ msgstr "Repetir: Tudo"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["d24cc72b2c229af3ee1341e54bc975fbd3c2911f83ead223ef9494d45d43e209",
-# "contextual:f36e4a138a6d2294ea689149b5d75237191988d4ec032ae9bfb08fcfb37912f0"]]
+# "contextual:cceeaa3830cd9c9c703801ba4c5e870710e53f440655faca2d00f79c0bcd62b0"]]
 #: src/views/player/Playlist.qml:64
 msgid "Repeat: Off"
 msgstr "Repetir: Desativado"
@@ -576,7 +575,7 @@ msgstr "Repetir: Desativado"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["384b43fbbb5d1d43207b75d5b0bf414a3cdd65f7f12cbcdefe96026df147213b",
-# "contextual:81b66622b667c4e202c8a49ad339c20a5b7a9f59ea427b639f7efdd4d9c64df8"]]
+# "contextual:56559297a3f20969d4476f6542ad35883978bff5cd5b85a282c5e56f9744be8c"]]
 #: src/views/player/Playlist.qml:63
 msgid "Repeat: One"
 msgstr "Repetir: Uma vez"
@@ -584,39 +583,39 @@ msgstr "Repetir: Uma vez"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["91a7a94f214382ec26b63d16bdced2d6b2e566f452e4d10b852570db763742c8",
-# "contextual:07ea5023fe5ec1190ed7c041ce7b3cbe9942e36d8003915968cbf75120922b87"]]
+# "contextual:1ab318430c8b41587245607ebe684b7fb7fe0fd6efee054fb010e6c3c86eb667"]]
 #: src/views/settings/SettingsDialog.qml:72
 msgid "Replay"
 msgstr "Repetir"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["76670c6de1f79d8efd145f8c1579fbbab7c084b3ca81aab4a2ca308d459c85d0",
-# "contextual:898e441b3082efdde23293d9eff408cc57c8ce5bf47ddf8fbe1bfa6dd685f2eb"]]
+# [["aa693cac5d5a9c863eed1eef320f279cbdeda48175bba0ce3e396ec33c409540",
+# "contextual:bdfd9fa68d596bdaf67b3ced54dcf335b8f35146bcb53b8a8b07b830c201687a"]]
 #: src/views/settings/SettingsDialog.qml:81
 msgid "Replay All"
-msgstr "Repetir tudo"
+msgstr "Reproduzir Tudo"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["51963534f5a2b1951b23af1319e5585a37bc090c1f956fb1eaaa9780a53676b3",
-# "contextual:5b51cf874d2bb28d50d48dd0bed541435ff13a3caa3c212dffe98888b18214b5"]]
+# [["26c54cc03e471ac7a4c948f1618101e5a40f7d2434da19530279ef844a442ad2",
+# "contextual:7875801ab59adbef6f08c36329fd1ffdfe90e542e8685d12d1b4dbb51d25e629"]]
 #: src/views/settings/SettingsDialog.qml:80
 msgid "Replay One"
-msgstr "Repetir uma vez"
+msgstr "Repetir Uma vez"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["5bbc69ebe4409fdf8cf3061b87a6d6a44768dd992f8a879e539bb2392878d43d",
-# "contextual:07dce48cf8357922c95ac50824d23a0c9e4346bf9f65c47b6fac6124bed6b34d"]]
+# [["f27739f699884d36ba34fa46d6d8cad43e32bf1201b420c9c4a966ee69b73d30",
+# "contextual:11b182f985e7ed7074e29c2200afe2bbf84d6ca8143fef3b920903a737e8b9d2"]]
 #: src/views/player/Playlist.qml:41
 msgid "Save playlist to file"
-msgstr "Salvar lista de reprodução em arquivo"
+msgstr "Salve a lista de reprodução em um arquivo"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["8b86c109e94a0e2508550e20672a3b38f57fb0350efd1d18a77afe8c62d28146",
-# "contextual:f3e9574fad28b3451d370d52ef21979e4129080b605302787e288bb364cd4a8f"]]
+# "contextual:5e398cf71d366827e7fe0b2445b40d19c6ee18d6e28f397df6cfc680366b8de3"]]
 #: src/views/collection/CollectionsView.qml:110
 msgid "Search collections"
 msgstr "Pesquisar coleções"
@@ -624,23 +623,23 @@ msgstr "Pesquisar coleções"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["5374d140d14e0a841ec4f0959590ccc4b444ccbaa59a3999b1ea2b90e6620dd7",
-# "contextual:8e9761b6bdd8839a5120eb526e53f43e58b01a85c1ff5df13dd786d23dc8a3d1"]]
+# "contextual:687a4546f553a636809d5521f6cf73f63e4a36c9cda29c70e533c316b966ffff"]]
 #: src/main.qml:785
 msgid "Search library"
 msgstr "Pesquisar biblioteca"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["778cde02a8b4a4a35f786838107c5a3e2868f51ce71cfd01890e2cfff760ee0e",
-# "contextual:dc5c7bee526d4a64ecf4e6581a2b0bc6bc7687dbdb0d3d89660331ade1df94b4"]]
+# [["277f18bdc56b3d83e8a713eb08b5031daf5a0e1b597717295880b56270495854",
+# "contextual:1ddfa128545a191a40538080d7c2003ed39ac37ba86ec09179a7c17fda68fead"]]
 #: src/main.qml:937
 msgid "Search tags"
-msgstr "Pesquisar tags"
+msgstr "Pesquisar por tags"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c4e2c77e12b9600b70e4ad5bdce6489d805f396b5474a586f77bb7a34fb989fd",
-# "contextual:c67228374362de9c18cbc31a5038eae6dc8e214cc45fb66ede1da53ee7b76c3c"]]
+# "contextual:3ce770d1a056953dd3d43d014ecb13feaee296880be79becc15bb39db8d25cae"]]
 #: src/main.qml:785 src/main.qml:937 src/views/BrowserLayout.qml:17
 #: src/views/collection/CollectionsView.qml:110
 msgid "Search videos"
@@ -648,40 +647,40 @@ msgstr "Pesquisar vídeos"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["8d0ece9891ebb6dae9e0f30480b0c60ba946e0a1af7dab3bda2ca2447aa2b9d2",
-# "contextual:b0914b1b988947dcf54140b27c3326675ca08375982073ba2d4ec252bc5f8371"]]
+# [["ddf9b08d99b56d5e4983305a01b322bb16635b909f352727b92a15a6f5bc083f",
+# "contextual:6c652d3964daea092f8960bced9a4f76b346ca1b5b972675439e22375216f958"]]
 #: src/views/settings/ShortcutsDialog.qml:119
 msgid "Seek Backward 10 Seconds"
-msgstr "Avançar 10 segundos"
+msgstr "Buscar 10 segundos para trás"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["a520cce96228ccb8915cf3f2e622ca3dbd1d23b1c9d6c578443a2fb94a0e190c",
-# "contextual:8047e5062e3b8a32f713bdb8c897424a938f3d91a2bf4c17ae9637913cae0dc4"]]
+# [["96273de1717e759854eb6f4b0668e8eaefc1594b1f9f6d0434afc7adf5396be1",
+# "contextual:7d60ffc0faea114b564f7d8b7518ca5ad6875f969423d472f86cb5154b869df5"]]
 #: src/views/settings/ShortcutsDialog.qml:93
 msgid "Seek Backward 5 Seconds"
-msgstr "Avançar 5 segundos"
+msgstr "Buscar 5 segundos para trás"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["8d0ece9891ebb6dae9e0f30480b0c60ba946e0a1af7dab3bda2ca2447aa2b9d2",
-# "contextual:3f1baf85cb8feb17cfce52643f36ec64e6ab2349a46ef9459095324c00fc6e18"]]
+# [["2e1ee677f0fe6b77c3fc7d744a843ba6d317aeaeef79bb591919331e47caca92",
+# "contextual:c436ece59d8fe6ff6f3170e360560a0e70fb00377d0fba60bb4af1a2f5708b7a"]]
 #: src/views/settings/ShortcutsDialog.qml:132
 msgid "Seek Forward 10 Seconds"
-msgstr "Avançar 10 segundos"
+msgstr "Procurar Avançado por 10 Segundos"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["a520cce96228ccb8915cf3f2e622ca3dbd1d23b1c9d6c578443a2fb94a0e190c",
-# "contextual:65573ae1f5d79950995ab2d8bb3bd137eff0e46759b5076cf167979608458e15"]]
+# [["f779d90d0b32d62367ac60acfbc9ab05539146a84f1a8032e08a3b0fbe51562e",
+# "contextual:003857dbd0c3d8a58ba02a631b1401a2802b13d92d2ba00b0a2c6e7d9f2a1cc6"]]
 #: src/views/settings/ShortcutsDialog.qml:106
 msgid "Seek Forward 5 Seconds"
-msgstr "Avançar 5 segundos"
+msgstr "Procurar Avançado por 5 Segundos"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["6a57618c2593b520f12bef6c2278434e7333b1aef43a7810fa221d19fa045d3f",
-# "contextual:2e2aab316aa8d9bb5239f0e26c4d54297789c38181e759ae7987e5610975df86"]]
+# "contextual:cb4fe09238a83078520e5003b19a34d5c0f8fe41887e278a7aa7b9c526281571"]]
 #: src/views/ItemMenu.qml:15
 msgctxt "@action:inmenu"
 msgid "Select"
@@ -696,7 +695,7 @@ msgstr "Configurações"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["4f30b1f869e56fcbbfdc4be75316279460f42613dbfe821bfc663958612c4f18",
-# "contextual:b46ddb624b8a31ffef1b915f7de15a6b79e4c94611dca98a9a28a67b2ce257dc"]]
+# "contextual:058a882093303eea5ff7e46abd19783f45ae230f97dc0d809ed93f7d59718523"]]
 #: src/main.qml:576 src/views/settings/ShortcutsDialog.qml:9
 msgid "Shortcuts"
 msgstr "Atalhos"
@@ -704,26 +703,26 @@ msgstr "Atalhos"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["9d2d2a257aac150cd4e652ba727934709fe49274f3fdc731bc4df6013cddbcf8",
-# "contextual:1d32cb48206edd9fbb09500a4a83f7027c0914696cc42759e81eebfad67c0362"]]
+# "contextual:c091033fedb43f41b78ccc85464349959052f6b7b5409339fd04ed10d17d8890"]]
 #: src/views/settings/ShortcutsDialog.qml:76
 msgid "Shortcuts available while the player view has focus."
 msgstr "Atalhos disponíveis enquanto a visualização do player está em foco."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["86b39c3aa35e6b76212087e5c3c7eb7dcfb6cd1f60a0bf3bc2dddf198f56e940",
-# "contextual:fd5b2715069fe5a70f8972b55d17f4703b27cb3d5f825c3b56dee2e8944069fa"]]
+# [["98a8480f4708fc390bae533db09cb6c6061861ddaa83838ec4f04e2e75fac77e",
+# "contextual:0546c69c067f640abd7183ca77e1ed4a794808e6b3ce24b16eb77dfb341b573b"]]
 #: src/views/settings/ShortcutsDialog.qml:190
 msgid "Show Shortcuts"
-msgstr "Mostrar atalhos"
+msgstr "Mostrar Atalhos"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["b488747665f3cf9dc05853ae78c857f7ae0f86f4d8adbaa076bbda0e9d788b53",
-# "contextual:1ab5459d686b487261c65fc55b68482dd5e4b6b0622de810f6e38b64160e017a"]]
+# [["9f920d6a8d3b88662463b1b45527db9b09b4f1c9ae3ceb0848f8058bc437ee27",
+# "contextual:6ced397056abf66d8faa7caf4fc1846029ce5a16f08aa6d697a4b1342b8dfaae"]]
 #: src/views/settings/SettingsDialog.qml:59
 msgid "Shuffle Playback"
-msgstr "Reproduzir aleatoriamente"
+msgstr "Reprodução aleatória"
 
 #: src/main.qml:325
 msgid "Size"
@@ -732,7 +731,7 @@ msgstr "Tamanho"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c2dd9337cd2050613726cd31d938bac3c5a9d870923ae3b22468c4628636a958",
-# "contextual:e9b6b6c286a8aa34e61c8689e5966c0f0ee0c018b78cd2cdb107edf7a468313b"]]
+# "contextual:19e57e711558c0ee8b0cd3cc4f1cc23cef1b8c0177c4ae01efd4f33c2452eb0c"]]
 #: src/main.qml:881 src/views/BrowserLayout.qml:36
 #: src/views/BrowserLayout.qml:207
 #: src/views/collection/CollectionsView.qml:191
@@ -742,7 +741,7 @@ msgstr "Tamanho (Maior)"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["6fb75bf00870c4e1724d99cde87ad1d5f6700460bfb80aa09f5ced4ae960db15",
-# "contextual:2be3c8046560cd07ab35ef8d919ac4ea8c277bfc01af3cb639e4025695d391dd"]]
+# "contextual:95f7bb05231b2ba8067d4801386da97a6ac698625aa1c2e6422289056521927d"]]
 #: src/main.qml:868 src/views/BrowserLayout.qml:35
 #: src/views/BrowserLayout.qml:194
 #: src/views/collection/CollectionsView.qml:178
@@ -752,7 +751,7 @@ msgstr "Tamanho (Menor)"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["852709f3536dbf53a11b1de10cb11c28d7aa8adaf5de9638c966a629c987ff94",
-# "contextual:4690c3d25faed45b32ddb8dc4750828da24afcdf466633773135d1eeaefc8998"]]
+# "contextual:060feaf978ab868199a0a86fa649f9aded7153b17626f5fd9292987e06b883b9"]]
 #: src/views/tags/TagsGrid.qml:62
 msgid "Sort"
 msgstr "Classificar"
@@ -763,11 +762,11 @@ msgstr "Fontes"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["2ff376991841aaa266c6eae0c8d975e5a5e5228d8b7c26d0c943698a4356e4c8",
-# "contextual:05d2eea21e32759e025407dcdf20596ab101ca8e09ff2ba9f493d3c99c09432a"]]
+# [["6eb2486b40129c1d85afe71b97bf7e8b63345305f6dfde8399e9fc11b59a0779",
+# "contextual:209ad19cc89cf452765446f9fe02546ad9195473b74f939cfbf041e02abec524"]]
 #: src/main.qml:520
 msgid "Stretch to Screen"
-msgstr "Esticar para tela"
+msgstr "Alargar para Tela"
 
 #: src/main.qml:539 src/views/player/MPVPlayer.qml:83
 msgid "Subtitles"
@@ -779,12 +778,12 @@ msgstr "Etiqueta"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["dd191c539b7bdee40a62c0c34f20c72932b456b312dd20281875a2cd1f147ef2",
-# "contextual:36dc294532d8e77b61cd5fd47bd44be2ced48daa4de66914489b4d6d4833d13e"]]
+# [["1503916a2ab2b0fd6768d3455fd8f2d9aa3b31333a8507dadcad983704a975d7",
+# "contextual:7c33a54a9b12b5fd1f877a8e83187d33a7f930a8d49825025c21f569ac5d176f"]]
 #: src/views/ItemMenu.qml:47
 msgctxt "@action:inmenu"
 msgid "Tag"
-msgstr "Marcar"
+msgstr "Tag"
 
 #: src/main.qml:684 src/models/tagsmodel.cpp:20 src/models/tagsmodel.cpp:58
 #: src/views/settings/ShortcutsDialog.qml:45
@@ -794,7 +793,7 @@ msgstr "Etiquetas"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["bf79824813f5c84e2bf2c7c26d3c8028b2df58ce2c4d0dccb370919e924957ba",
-# "contextual:69f82cf78c562f5ea04b29d4c079dcd2e42dee204257d8b1435a0795ac0d3aa5"]]
+# "contextual:351d20e8f15ebaf892213e3227685d8eeab0e437d479e0a9600d9c31fe3634bf"]]
 #: src/views/tags/TagsView.qml:41
 msgid "There are no videos associated with this tag."
 msgstr "Não há vídeos associados a este marcador."
@@ -802,7 +801,7 @@ msgstr "Não há vídeos associados a este marcador."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["60430347afc9abb56ce01b64cd470227bca290e1fc0a78e9e57cbe996aea62fe",
-# "contextual:c57a6adc38c9bbaad4f3b53476a323a260f62ad95cf291b27269a088bc281376"]]
+# "contextual:84c57e01d4c37ec74f6342efb80e024e80541359e30c7d3f2e7fa26ccc155500"]]
 #: src/views/collection/CollectionsView.qml:363
 msgid "There are no videos in this collection."
 msgstr "Não há vídeos nesta coleção."
@@ -810,7 +809,7 @@ msgstr "Não há vídeos nesta coleção."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["b4aa6cbb2538c0006b7071a435dd9d051faffbfb7796f0bc8ea5bedcbdf80ac7",
-# "contextual:94f9487747848b283b9869882ccdf230635cf7d0c7b2dc7fe81ff5bfa6eb9d9e"]]
+# "contextual:94ae2d4aa4d655bd4a457fb38183696c0ea72ae2f87e86e7272cb078226874f7"]]
 #: src/main.qml:816 src/views/BrowserLayout.qml:31
 #: src/views/BrowserLayout.qml:142
 #: src/views/collection/CollectionsView.qml:126
@@ -820,7 +819,7 @@ msgstr "Título (A-Z)"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["8064be58d677415e216c373dbf647861a5f92e613772cc7f098fab62b8bcbe7e",
-# "contextual:a81f137f4c04543c86dc025adc7ffa507f8ef0c213a20819fe7b01c23e90135f"]]
+# "contextual:96dfa5806729815b9886c32e7034295a1c7e70c1c242eb387396dc43273e4d90"]]
 #: src/main.qml:829 src/views/BrowserLayout.qml:32
 #: src/views/BrowserLayout.qml:155
 #: src/views/collection/CollectionsView.qml:139
@@ -829,11 +828,11 @@ msgstr "Título (Z-A)"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["b16341f80f2728a609a4b0d05dbbe3e108b8d8faed32137055f47cca3daf4aa8",
-# "contextual:3d42900fbea6f2067de2e2d4abe570169db846ccf8babff1fd630e157836659d"]]
+# [["3e6520f6fa2c2ed602444ecd746f6c72e2843a0af8518eb9a1540b53ba439599",
+# "contextual:53a9d2ac0560aa54412c2b99abf4e1c7452397e0a0062462ae94dc7a65d92a1a"]]
 #: src/views/settings/ShortcutsDialog.qml:204
 msgid "Toggle Full Screen"
-msgstr "Alternar entre tela inteira e tela normal"
+msgstr "Ativar/Ter Minimizar Tela Inteira"
 
 #: src/main.qml:469
 msgid "Toggle sidebar"
@@ -846,7 +845,7 @@ msgstr "Tipo"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["596822a105f68f371dfec696c7da20a15c3088fa564f6e5d07fff6ba8a3ec843",
-# "contextual:46df816894dc853eb429b3a4d1693f32abda5669aef3f31b608395a2425e3892"]]
+# "contextual:6df5004911f25faef4b13520ddcac01d9b89affa1648a2ee7071c402205813f9"]]
 #: src/main.qml:894 src/views/BrowserLayout.qml:37
 #: src/views/BrowserLayout.qml:220
 #: src/views/collection/CollectionsView.qml:204
@@ -855,11 +854,11 @@ msgstr "Tipo (A-Z)"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["54bad37dc1a0d68af5429b3c993fda4fa58acc325641cbae553f1d742b9da6a2",
-# "contextual:658c941946d83cbd047b2d5784ed3fa4cf8fe808c8309808aaf87e8166196aa2"]]
+# [["d468c8df8403fa58c940c3d286953421f329a5ced6d8ce2cb801bdb2899ba818",
+# "contextual:2c643f001356851d77717828e3602ef024c632fe2b7bdfb433aa3fb0c801b911"]]
 #: src/views/settings/SettingsDialog.qml:22
 msgid "Use hardware acceleration for playback when available."
-msgstr "Usar aceleração de hardware para reprodução, quando disponível"
+msgstr "Use aceleração de hardware para reprodução quando disponível."
 
 #: src/models/tagsmodel.cpp:12
 msgid "Videos"
@@ -867,24 +866,24 @@ msgstr "Vídeos"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["1bfd63d9bda2dd56d5f9cbd0416e088f4d8457bef315727a2d1d818f4d5580ec",
-# "contextual:0838550f5efd6a4698205ec34458a831dd6609bee206b9b84307b29d83c66882"]]
+# [["25f0b0c5b6ab5f5cfa11d4bb04d604b47f5722fc16d0210ef24ad9e23ef90173",
+# "contextual:c7f77567534f9faaf859f04bd7acab876c8d80486560319e33fc8952d6ad2d5a"]]
 #: src/views/settings/ShortcutsDialog.qml:158
 msgid "Volume Down"
-msgstr "Diminuir volume"
+msgstr "Volume Down"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["3fe722a3e7c7651fffcae5a37f677a0bb45680d045673b884eb7287604f3deee",
-# "contextual:8f08097dbbf3021c8ed9acc3acfc46d6001926737c38638842efab5527e280e4"]]
+# [["27089dc7fe1ea88f974bbb5fbcc39f426e4a86c76596ecf9cccf39b1cc38279d",
+# "contextual:6efab2666a4845fff6de5bb348fe5bec7bdb0d5159b5de2474a61fab6e3a9ea8"]]
 #: src/views/settings/ShortcutsDialog.qml:145
 msgid "Volume Up"
-msgstr "Aumentar volume"
+msgstr "Aumentar Volume"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["af48b569bcfd3822bc8faf76f2375d30b38b5f01908dba26f8726af1e25d0adb",
-# "contextual:1bf708c32178c46aaabcb4ea8cb3c8756243da3a2c5c5cca82e04fd8b27e1a38"]]
+# "contextual:4c4a7fa65c6eace57dac40116895cf7a770ea3d04af8bf2f8f501d7c32b51cfe"]]
 #: src/main.cpp:123
 msgid "© %1 Made by Nitrux | Built with MauiKit"
 msgstr "© %1 Criado pela Nitrux | Construído com o MauiKit"
