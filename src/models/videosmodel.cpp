@@ -5,6 +5,7 @@
 #include <QFileInfo>
 #include <QDebug>
 #include <QSaveFile>
+#include <QSet>
 #include <QTextStream>
 #include <MauiKit4/FileBrowsing/tagging.h>
 #include <MauiKit4/FileBrowsing/fmstatic.h>
@@ -348,8 +349,28 @@ void VideosModel::componentComplete()
 
     connect(m_fileLoader, &FMH::FileLoader::itemsReady,[this](FMH::MODEL_LIST items)
     {
+        QSet<QString> existingUrls;
+        for (const auto &item : this->list) {
+            existingUrls.insert(item.value(FMH::MODEL_KEY::URL));
+        }
+
+        FMH::MODEL_LIST newItems;
+        for (const auto &item : items) {
+            const auto url = item.value(FMH::MODEL_KEY::URL);
+            if (url.isEmpty() || !existingUrls.contains(url)) {
+                newItems << item;
+                if (!url.isEmpty()) {
+                    existingUrls.insert(url);
+                }
+            }
+        }
+
+        if (newItems.isEmpty()) {
+            return;
+        }
+
         Q_EMIT this->preListChanged();
-        this-> list << items;
+        this->list << newItems;
         Q_EMIT this->postListChanged();
         Q_EMIT this->countChanged();
     });
