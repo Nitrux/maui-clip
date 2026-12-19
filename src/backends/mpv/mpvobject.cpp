@@ -168,6 +168,14 @@ MpvObject::MpvObject(QQuickItem * parent)
 
     mpv_set_wakeup_callback(mpv, MpvObject::mpvEvents, this);
 
+    connect(this, &MpvObject::ready, this, [this]() {
+        m_renderReady = true;
+        if (m_playPending) {
+            m_playPending = false;
+            playUrl();
+        }
+    }, Qt::QueuedConnection);
+
     connect(this, &MpvObject::fileLoaded,
             this, &MpvObject::loadTracks);
 
@@ -651,6 +659,7 @@ void MpvObject::play()
 
 void MpvObject::stop()
 {
+    m_playPending = false;
     m_eofTransitionInProgress = false;
     this->command(QStringList () << "stop" << "");
     Q_EMIT this->stopped();
@@ -778,6 +787,12 @@ bool MpvObject::hardwareDecoding() const
 
 void MpvObject::playUrl()
 {
+    // libmpv requires the render context before loading the first video.
+    if (!m_renderReady) {
+        m_playPending = true;
+        return;
+    }
+
     m_eofTransitionInProgress = false;
 
     if(!m_source.isEmpty() && m_source.isValid())

@@ -273,6 +273,8 @@ private:
     QMediaPlayer::MediaStatus  m_status = QMediaPlayer::NoMedia;
     bool m_hardwareDecoding = true;
     bool m_eofTransitionInProgress = false;
+    bool m_renderReady = false;
+    bool m_playPending = false;
 };
 
 class MpvRenderer : public QQuickFramebufferObject::Renderer
