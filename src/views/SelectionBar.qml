@@ -12,6 +12,17 @@ Maui.SelectionBar
 
     display: ToolButton.IconOnly
 
+    function toggleItem(item)
+    {
+        if (!item || !item.url)
+            return
+
+        if (contains(item.url))
+            removeAtUri(item.url)
+        else
+            append(item.url, item)
+    }
+
     onCountChanged:
     {
         if (!windowRoot)

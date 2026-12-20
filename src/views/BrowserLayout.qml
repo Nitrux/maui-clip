@@ -280,7 +280,7 @@ Maui.AltBrowser
         {
             control.currentView.currentIndex = index
             control.currentView.forceActiveFocus()
-            control.currentView.itemsSelected([index])
+            control.selectionBar?.toggleItem(control.listModel.get(index))
         }
 
         onClicked: (mouse) =>
@@ -288,7 +288,7 @@ Maui.AltBrowser
             control.currentView.currentIndex = index
             control.currentView.forceActiveFocus()
             if (selectionMode || (mouse.button == Qt.LeftButton && (mouse.modifiers & Qt.ControlModifier))) {
-                control.currentView.itemsSelected([index])
+                control.selectionBar?.toggleItem(control.listModel.get(index))
             } else if (Maui.Handy.singleClick) {
                 control.itemClicked(listModel.get(index))
             }
@@ -381,7 +381,7 @@ Maui.AltBrowser
                 control.currentView.currentIndex = index
                 control.currentView.forceActiveFocus()
                 if (selectionMode || (mouse.button == Qt.LeftButton && (mouse.modifiers & Qt.ControlModifier))) {
-                    control.currentView.itemsSelected([index])
+                    control.selectionBar?.toggleItem(control.listModel.get(index))
                 } else if (Maui.Handy.singleClick) {
                     control.itemClicked(listModel.get(index))
                 }
@@ -419,7 +419,7 @@ Maui.AltBrowser
             {
                 control.currentView.currentIndex = index
                 control.currentView.forceActiveFocus()
-                control.currentView.itemsSelected([index])
+                control.selectionBar?.toggleItem(control.listModel.get(index))
             }
 
             onContentDropped:

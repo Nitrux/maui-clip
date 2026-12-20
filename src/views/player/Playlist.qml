@@ -155,14 +155,14 @@ Maui.Page
                 opacity: _listDelegate.hovered ? 0.8 : 0.6
             }
 
-            onToggled: _browser.itemsSelected([index])
+            onToggled: root.selectionBar.toggleItem(control.listModel.get(index))
 
             onClicked: (mouse) =>
             {
                 control.currentIndex = index
 
                 if (selectionMode || (mouse.button == Qt.LeftButton && (mouse.modifiers & Qt.ControlModifier))) {
-                    _browser.itemsSelected([index])
+                    root.selectionBar.toggleItem(control.listModel.get(index))
                 } else if (Maui.Handy.singleClick) {
                     playAt(index)
                 }

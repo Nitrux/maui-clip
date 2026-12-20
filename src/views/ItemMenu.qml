@@ -21,8 +21,8 @@ Maui.ContextualMenu
 
             const item = model ? model.get(index) : null
 
-            if (selectionBar && item && item.url)
-                selectionBar.append(item.url, item)
+            if (selectionBar)
+                selectionBar.toggleItem(item)
         }
     }
 

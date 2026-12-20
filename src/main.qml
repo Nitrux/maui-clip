@@ -1698,12 +1698,43 @@ Maui.ApplicationWindow
                         parent: _slider.parent
                         anchors.left: _slider.left
                         anchors.right: _slider.right
-                        y: _slider.y
-                        height: _slider.height
+                        y: _slider.y + (_slider.height - height) / 2
+                        height: _seekHandle.height
                         z: _slider.z + 1
                         visible: _slider.visible
                         enabled: _slider.enabled
+                        hoverEnabled: true
                         cursorShape: Qt.PointingHandCursor
+
+                        Rectangle
+                        {
+                            id: _seekHandle
+                            x: _slider.leftPadding + _slider.visualPosition * _slider.availableWidth - width / 2
+                            width: Maui.Style.iconSizes.small
+                            height: width
+                            radius: width / 2
+                            color: Maui.Theme.highlightColor
+                            opacity: parent.containsMouse ? 1 : 0
+
+                            Behavior on opacity
+                            {
+                                NumberAnimation
+                                {
+                                    duration: Maui.Style.units.shortDuration
+                                    easing.type: Easing.OutCubic
+                                }
+                            }
+                        }
+
+                        containmentMask: QtObject
+                        {
+                            function contains(point: point): bool
+                            {
+                                const trackY = point.y + (_slider.height - _seekHandle.height) / 2
+                                return (point.x >= 0 && point.x <= _slider.width && trackY >= 0 && trackY <= _slider.height)
+                                    || _seekHandle.contains(Qt.point(point.x - _seekHandle.x, point.y))
+                            }
+                        }
 
                         property real lastX: 0
 
@@ -1722,7 +1753,7 @@ Maui.ApplicationWindow
 
                             const scale = (_slider.to - _slider.from) / Math.max(1, _slider.availableWidth)
                             // Above the bar, scrub at up to one millisecond per pixel.
-                            const fine = mouse.y < -Maui.Style.units.gridUnit
+                            const fine = mouse.y + y - _slider.y < -Maui.Style.units.gridUnit
                             const delta = (mouse.x - lastX) * (fine ? Math.min(scale, 1) : scale)
                             lastX = mouse.x
                             const target = Math.max(_slider.from, Math.min(_slider.to, _slider.value + delta))
